@@ -1,0 +1,94 @@
+﻿{
+  "SchemaVersion": 1,
+  "UpdatedAt": "2026-11-30",
+  "Formats": [
+    {
+      "Id": "tax-invoice-a4-hsn",
+      "Name": "Tax Invoice (A4 with HSN Table)",
+      "Category": "Tax Invoice",
+      "PaperSize": "A4",
+      "TargetFileName": "TaxInvoice.frx",
+      "Description": "Full A4 GST Tax Invoice with Billing \u0026 Shipping boxes, 10-column item grid, HSN-wise CGST/SGST/IGST summary table, and dynamic DB company details.",
+      "Version": "2.0",
+      "DownloadUrl": "files/tax-invoice-a4-hsn.frx",
+      "PreviewImageUrl": "previews/tax-invoice-a4-hsn.png"
+    },
+    {
+      "Id": "retail-invoice-80mm-hsn",
+      "Name": "Retail Invoice (80mm with HSN Table)",
+      "Category": "Retail Invoice",
+      "PaperSize": "80mm",
+      "TargetFileName": "RetailInvoice.frx",
+      "Description": "80mm thermal POS receipt with itemized breakdown, discount summary, amount in words, and HSN-wise GST table.",
+      "Version": "1.0",
+      "DownloadUrl": "files/retail-invoice-80mm-hsn.frx",
+      "PreviewImageUrl": "previews/retail-invoice-80mm-hsn.png"
+    },
+    {
+      "Id": "retail-invoice-80mm-gst",
+      "Name": "Retail Invoice (80mm CGST/SGST Only)",
+      "Category": "Retail Invoice",
+      "PaperSize": "80mm",
+      "TargetFileName": "RetailInvoice_GstSummary.frx",
+      "Description": "Compact 80mm thermal POS receipt with slab-wise CGST/SGST tax summary (without HSN column).",
+      "Version": "1.0",
+      "DownloadUrl": "files/retail-invoice-80mm-gst.frx",
+      "PreviewImageUrl": "previews/retail-invoice-80mm-gst.png"
+    },
+    {
+      "Id": "retail-invoice-80mm-crisp",
+      "Name": "Retail Invoice (80mm Thermal Crisp)",
+      "Category": "Retail Invoice",
+      "PaperSize": "80mm",
+      "TargetFileName": "RetailInvoice.frx",
+      "Description": "High-contrast 80mm thermal receipt optimized for sharp dark printing on 203 DPI thermal printers.",
+      "Version": "1.0",
+      "DownloadUrl": "files/retail-invoice-80mm-crisp.frx",
+      "PreviewImageUrl": "previews/retail-invoice-80mm-crisp.png"
+    },
+    {
+      "Id": "sales-return-80mm",
+      "Name": "Sales Return Receipt (80mm)",
+      "Category": "Returns",
+      "PaperSize": "80mm",
+      "TargetFileName": "SalesReturn.frx",
+      "Description": "80mm thermal Sales Return / Exchange receipt format.",
+      "Version": "1.0",
+      "DownloadUrl": "files/sales-return-80mm.frx",
+      "PreviewImageUrl": "previews/sales-return-80mm.png"
+    },
+    {
+      "Id": "purchase-return-a4",
+      "Name": "Purchase Return / Debit Note (A4)",
+      "Category": "Returns",
+      "PaperSize": "A4",
+      "TargetFileName": "PurchaseReturn.frx",
+      "Description": "A4 Purchase Return / Debit Note format with supplier details, HSN, tax summary, and net total.",
+      "Version": "1.0",
+      "DownloadUrl": "files/purchase-return-a4.frx",
+      "PreviewImageUrl": "previews/purchase-return-a4.png"
+    },
+    {
+      "Id": "credit-note-a4",
+      "Name": "Credit Note (A4)",
+      "Category": "Credit Note",
+      "PaperSize": "A4",
+      "TargetFileName": "CreditNote.frx",
+      "Description": "A4 GST Credit Note format with original bill reference, itemized table, and totals.",
+      "Version": "1.0",
+      "DownloadUrl": "files/credit-note-a4.frx",
+      "PreviewImageUrl": "previews/credit-note-a4.png"
+    },
+    {
+      "Id": "approval-challan-80mm",
+      "Name": "Approval Challan (80mm)",
+      "Category": "Approval",
+      "PaperSize": "80mm",
+      "TargetFileName": "ApprovalInvoice.frx",
+      "Description": "80mm Approval / Trial Challan slip with customer details, remarks, and item list.",
+      "Version": "1.0",
+      "DownloadUrl": "files/approval-challan-80mm.frx",
+      "PreviewImageUrl": "previews/approval-challan-80mm.png"
+    }
+  ]
+}
