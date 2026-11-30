@@ -1,4 +1,4 @@
-﻿{
+{
   "SchemaVersion": 1,
   "UpdatedAt": "2026-11-30",
   "Formats": [
@@ -89,6 +89,72 @@
       "Version": "1.0",
       "DownloadUrl": "files/approval-challan-80mm.frx",
       "PreviewImageUrl": "previews/approval-challan-80mm.png"
+    },
+    {
+      "Id": "barcode-regular-50x25",
+      "Name": "Regular Barcode Label (50x25mm)",
+      "Category": "Barcode",
+      "PaperSize": "50x25mm",
+      "TargetFileName": "regular.frx",
+      "Description": "Standard 50x25mm garment barcode sticker with Item, Brand/Colour/Size, Code128 barcode, and MRP.",
+      "Version": "1.0",
+      "DownloadUrl": "files/barcode-regular-50x25.frx",
+      "PreviewImageUrl": "previews/barcode-regular-50x25.png"
+    },
+    {
+      "Id": "barcode-38x38",
+      "Name": "Square Barcode Label (38x38mm)",
+      "Category": "Barcode",
+      "PaperSize": "38x38mm",
+      "TargetFileName": "38x38.frx",
+      "Description": "38x38mm square garment hang-tag / sticker format.",
+      "Version": "1.0",
+      "DownloadUrl": "files/barcode-38x38.frx",
+      "PreviewImageUrl": "previews/barcode-38x38.png"
+    },
+    {
+      "Id": "barcode-concept-38x38",
+      "Name": "Concept 38x38 Barcode Label",
+      "Category": "Barcode",
+      "PaperSize": "38x38mm",
+      "TargetFileName": "concept_38x38.frx",
+      "Description": "Concept-styled 38x38mm label layout with item details, Code128 barcode, and MRP.",
+      "Version": "1.0",
+      "DownloadUrl": "files/barcode-concept-38x38.frx",
+      "PreviewImageUrl": "previews/barcode-concept-38x38.png"
+    },
+    {
+      "Id": "barcode-mini-38x25",
+      "Name": "Mini Barcode Label (38x25mm)",
+      "Category": "Barcode",
+      "PaperSize": "38x25mm",
+      "TargetFileName": "mini.frx",
+      "Description": "Compact 38x25mm barcode label for small accessories, innerwear, and kids garments.",
+      "Version": "1.0",
+      "DownloadUrl": "files/barcode-mini-38x25.frx",
+      "PreviewImageUrl": "previews/barcode-mini-38x25.png"
+    },
+    {
+      "Id": "barcode-box-75x50",
+      "Name": "Box / Carton Label (75x50mm)",
+      "Category": "Barcode",
+      "PaperSize": "75x50mm",
+      "TargetFileName": "box.frx",
+      "Description": "Large 75x50mm box or carton label with detailed product info and bold barcode.",
+      "Version": "1.0",
+      "DownloadUrl": "files/barcode-box-75x50.frx",
+      "PreviewImageUrl": "previews/barcode-box-75x50.png"
+    },
+    {
+      "Id": "barcode-sale-50x25",
+      "Name": "Sale / Offer Barcode Label (50x25mm)",
+      "Category": "Barcode",
+      "PaperSize": "50x25mm",
+      "TargetFileName": "sale.frx",
+      "Description": "50x25mm promotional sale label showing MRP, discount/offer price, and barcode.",
+      "Version": "1.0",
+      "DownloadUrl": "files/barcode-sale-50x25.frx",
+      "PreviewImageUrl": "previews/barcode-sale-50x25.png"
     }
   ]
 }
