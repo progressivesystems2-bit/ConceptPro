@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Report ScriptLanguage="CSharp" ReportInfo.Created="2026-11-13" ReportInfo.Modified="2026-11-13" ReportInfo.CreatorVersion="2027.1.0.0">
+  <Dictionary>
+    <BusinessObjectDataSource Name="Items" ReferenceName="Items" DataType="null" Enabled="true">
+      <Column Name="SNo" DataType="System.Int32"/>
+      <Column Name="ItemName" DataType="System.String"/>
+      <Column Name="Description" DataType="System.String"/>
+      <Column Name="Brand" DataType="System.String"/>
+      <Column Name="Size" DataType="System.String"/>
+      <Column Name="Barcode" DataType="System.String"/>
+      <Column Name="Hsn" DataType="System.String"/>
+      <Column Name="SalesMan" DataType="System.String"/>
+      <Column Name="ItemCode" DataType="System.String"/>
+      <Column Name="DesignNo" DataType="System.String"/>
+      <Column Name="LineType" DataType="System.String"/>
+      <Column Name="Qty" DataType="System.String"/>
+      <Column Name="Rate" DataType="System.String"/>
+      <Column Name="Amount" DataType="System.String"/>
+      <Column Name="DiscountPercent" DataType="System.String"/>
+      <Column Name="DiscountAmount" DataType="System.String"/>
+      <Column Name="DiscountText" DataType="System.String"/>
+      <Column Name="TaxPercent" DataType="System.String"/>
+      <Column Name="TaxRate" DataType="System.String"/>
+      <Column Name="TaxAmount" DataType="System.String"/>
+      <Column Name="FinalAmt" DataType="System.String"/>
+      <Column Name="NetTotal" DataType="System.String"/>
+      <Column Name="SecondaryInfo" DataType="System.String"/>
+    </BusinessObjectDataSource>
+    <Parameter Name="CompanyName" DataType="System.String" Expression="&quot;CONCEPT GARMENTS&quot;"/>
+    <Parameter Name="Address" DataType="System.String" Expression="&quot;Main Road, Near Bus Stand, Daspalla - 752084&quot;"/>
+    <Parameter Name="Phone" DataType="System.String" Expression="&quot;Ph: +91 98765 43210&quot;"/>
+    <Parameter Name="GSTIN" DataType="System.String" Expression="&quot;21AXTPJ7480R1ZJ&quot;"/>
+    <Parameter Name="VouNo" DataType="System.String" Expression="&quot;PR-2026-00001&quot;"/>
+    <Parameter Name="BillDate" DataType="System.String" Expression="&quot;13/11/2026&quot;"/>
+    <Parameter Name="PartyName" DataType="System.String" Expression="&quot;XYZ Suppliers&quot;"/>
+    <Parameter Name="PartyAddress" DataType="System.String" Expression="&quot;&quot;"/>
+    <Parameter Name="PartyGSTIN" DataType="System.String" Expression="&quot;&quot;"/>
+    <Parameter Name="SuppBillNo" DataType="System.String" Expression="&quot;&quot;"/>
+    <Parameter Name="Note" DataType="System.String" Expression="&quot;&quot;"/>
+    <Parameter Name="TotalQty" DataType="System.String" Expression="&quot;8.00&quot;"/>
+    <Parameter Name="GrossTotal" DataType="System.String" Expression="&quot;12,000.00&quot;"/>
+    <Parameter Name="GSTAmount" DataType="System.String" Expression="&quot;720.00&quot;"/>
+    <Parameter Name="RoundedOffAmount" DataType="System.String" Expression="&quot;0.00&quot;"/>
+    <Parameter Name="NetTotal" DataType="System.String" Expression="&quot;12,720.00&quot;"/>
+  </Dictionary>
+  <ReportPage Name="Page1" PaperWidth="210" PaperHeight="297" LeftMargin="10" TopMargin="10" RightMargin="10" BottomMargin="10">
+    <ReportTitleBand Name="ReportTitle1" Width="718.2" Height="200" CanGrow="true">
+      <TextObject Name="txtCompanyName" Left="0" Top="0" Width="718.2" Height="28" CanGrow="true" Text="[CompanyName]" HorzAlign="Center" Font="Times New Roman, 18pt, style=Bold, Underline"/>
+      <TextObject Name="txtAddress" Left="0" Top="30" Width="718.2" Height="18" CanGrow="true" Text="[Address]" HorzAlign="Center" Font="Times New Roman, 10pt"/>
+      <TextObject Name="txtPhone" Left="0" Top="48" Width="359.1" Height="16" CanGrow="true" Text="Ph: [Phone]" Font="Times New Roman, 9pt"/>
+      <TextObject Name="txtGstin" Left="359.1" Top="48" Width="359.1" Height="16" CanGrow="true" Text="GSTIN: [GSTIN]" HorzAlign="Right" Font="Times New Roman, 9pt"/>
+      <TextObject Name="txtTitle" Left="0" Top="68" Width="718.2" Height="22" Text="PURCHASE RETURN / DEBIT NOTE" HorzAlign="Center" Font="Times New Roman, 12pt, style=Bold, Underline"/>
+
+      <TextObject Name="txtVouNo" Left="0" Top="96" Width="359.1" Height="20" Border.Lines="Left, Top, Bottom" Border.Color="Black" Padding="4, 2, 2, 2" Text="Voucher No: [VouNo]" VertAlign="Center" Font="Times New Roman, 9pt, style=Bold"/>
+      <TextObject Name="txtBillDate" Left="359.1" Top="96" Width="359.1" Height="20" Border.Lines="Top, Right, Bottom" Border.Color="Black" Padding="2, 2, 4, 2" Text="Date: [BillDate]" HorzAlign="Right" VertAlign="Center" Font="Times New Roman, 9pt, style=Bold"/>
+      <TextObject Name="txtParty" Left="0" Top="116" Width="718.2" Height="20" CanGrow="true" Border.Lines="Left, Right, Bottom" Border.Color="Black" Padding="4, 2, 4, 2" Text="Party: [PartyName]    GSTIN: [PartyGSTIN]    Supp Bill: [SuppBillNo]" VertAlign="Center" Font="Times New Roman, 9pt"/>
+      <TextObject Name="txtNote" Left="0" Top="136" Width="718.2" Height="18" CanGrow="true" Border.Lines="Left, Right, Bottom" Border.Color="Black" Padding="4, 2, 4, 2" Text="Note: [Note]" VertAlign="Center" Font="Times New Roman, 8.5pt"/>
+
+      <TextObject Name="hdrSNo" Left="0" Top="162" Width="35" Height="20" Border.Lines="All" Border.Color="Black" Padding="2, 2, 2, 2" Text="S.No" HorzAlign="Center" VertAlign="Center" Font="Times New Roman, 8.5pt, style=Bold"/>
+      <TextObject Name="hdrDesc" Left="35" Top="162" Width="200" Height="20" Border.Lines="All" Border.Color="Black" Padding="2, 2, 2, 2" Text="Description" VertAlign="Center" Font="Times New Roman, 8.5pt, style=Bold"/>
+      <TextObject Name="hdrHsn" Left="235" Top="162" Width="65" Height="20" Border.Lines="All" Border.Color="Black" Padding="2, 2, 2, 2" Text="HSN" HorzAlign="Center" VertAlign="Center" Font="Times New Roman, 8.5pt, style=Bold"/>
+      <TextObject Name="hdrQty" Left="300" Top="162" Width="50" Height="20" Border.Lines="All" Border.Color="Black" Padding="2, 2, 2, 2" Text="Qty" HorzAlign="Right" VertAlign="Center" Font="Times New Roman, 8.5pt, style=Bold"/>
+      <TextObject Name="hdrRate" Left="350" Top="162" Width="65" Height="20" Border.Lines="All" Border.Color="Black" Padding="2, 2, 2, 2" Text="Rate" HorzAlign="Right" VertAlign="Center" Font="Times New Roman, 8.5pt, style=Bold"/>
+      <TextObject Name="hdrAmt" Left="415" Top="162" Width="85" Height="20" Border.Lines="All" Border.Color="Black" Padding="2, 2, 2, 2" Text="Amount" HorzAlign="Right" VertAlign="Center" Font="Times New Roman, 8.5pt, style=Bold"/>
+      <TextObject Name="hdrTax" Left="500" Top="162" Width="55" Height="20" Border.Lines="All" Border.Color="Black" Padding="2, 2, 2, 2" Text="Tax%" HorzAlign="Right" VertAlign="Center" Font="Times New Roman, 8.5pt, style=Bold"/>
+      <TextObject Name="hdrTotal" Left="555" Top="162" Width="163.2" Height="20" Border.Lines="All" Border.Color="Black" Padding="2, 2, 2, 2" Text="Total" HorzAlign="Right" VertAlign="Center" Font="Times New Roman, 8.5pt, style=Bold"/>
+    </ReportTitleBand>
+
+    <DataBand Name="Data1" Top="204" Width="718.2" Height="22" CanGrow="true" DataSource="Items">
+      <TextObject Name="colSNo" Left="0" Top="0" Width="35" Height="22" GrowToBottom="true" Border.Lines="Left, Bottom" Padding="2, 2, 2, 2" Text="[Row#]" HorzAlign="Center" Font="Times New Roman, 8pt"/>
+      <TextObject Name="colDesc" Left="35" Top="0" Width="200" Height="22" CanGrow="true" GrowToBottom="true" Border.Lines="Left, Bottom" Padding="2, 2, 2, 2" Text="[Items.Description]" Font="Times New Roman, 8pt"/>
+      <TextObject Name="colHsn" Left="235" Top="0" Width="65" Height="22" GrowToBottom="true" Border.Lines="Left, Bottom" Padding="2, 2, 2, 2" Text="[Items.Hsn]" HorzAlign="Center" Font="Times New Roman, 8pt"/>
+      <TextObject Name="colQty" Left="300" Top="0" Width="50" Height="22" GrowToBottom="true" Border.Lines="Left, Bottom" Padding="2, 2, 2, 2" Text="[Items.Qty]" HorzAlign="Right" Font="Times New Roman, 8pt"/>
+      <TextObject Name="colRate" Left="350" Top="0" Width="65" Height="22" GrowToBottom="true" Border.Lines="Left, Bottom" Padding="2, 2, 2, 2" Text="[Items.Rate]" HorzAlign="Right" Font="Times New Roman, 8pt"/>
+      <TextObject Name="colAmt" Left="415" Top="0" Width="85" Height="22" GrowToBottom="true" Border.Lines="Left, Bottom" Padding="2, 2, 2, 2" Text="[Items.Amount]" HorzAlign="Right" Font="Times New Roman, 8pt"/>
+      <TextObject Name="colTax" Left="500" Top="0" Width="55" Height="22" GrowToBottom="true" Border.Lines="Left, Bottom" Padding="2, 2, 2, 2" Text="[Items.TaxRate]" HorzAlign="Right" Font="Times New Roman, 8pt"/>
+      <TextObject Name="colTotal" Left="555" Top="0" Width="163.2" Height="22" GrowToBottom="true" Border.Lines="Left, Right, Bottom" Padding="2, 2, 2, 2" Text="[Items.NetTotal]" HorzAlign="Right" Font="Times New Roman, 8pt"/>
+    </DataBand>
+
+    <ReportSummaryBand Name="ReportSummary1" Top="230" Width="718.2" Height="120" CanGrow="true">
+      <LineObject Name="SepLine1" Left="0" Top="0" Width="718.2" Height="0" Border.Width="2" Border.Color="Black"/>
+
+      <TextObject Name="lblGross" Left="0" Top="6" Width="360" Height="18" Text="Gross Total:" HorzAlign="Right" Font="Times New Roman, 9pt, style=Bold"/>
+      <TextObject Name="valGross" Left="360" Top="6" Width="358.2" Height="18" Padding="4, 2, 4, 2" Text="[GrossTotal]" HorzAlign="Right" Font="Times New Roman, 9pt"/>
+
+      <TextObject Name="lblGst" Left="0" Top="26" Width="360" Height="18" Text="GST Amount:" HorzAlign="Right" Font="Times New Roman, 9pt, style=Bold"/>
+      <TextObject Name="valGst" Left="360" Top="26" Width="358.2" Height="18" Padding="4, 2, 4, 2" Text="[GSTAmount]" HorzAlign="Right" Font="Times New Roman, 9pt"/>
+
+      <TextObject Name="lblRound" Left="0" Top="46" Width="360" Height="18" Text="Rounded Off:" HorzAlign="Right" Font="Times New Roman, 9pt, style=Bold"/>
+      <TextObject Name="valRound" Left="360" Top="46" Width="358.2" Height="18" Padding="4, 2, 4, 2" Text="[RoundedOffAmount]" HorzAlign="Right" Font="Times New Roman, 9pt"/>
+
+      <LineObject Name="SepLine2" Left="0" Top="68" Width="718.2" Height="0" Border.Width="1.5" Border.Color="Black"/>
+
+      <TextObject Name="lblNet" Left="0" Top="72" Width="360" Height="22" Text="Net Total:" HorzAlign="Right" Font="Times New Roman, 11pt, style=Bold"/>
+      <TextObject Name="valNet" Left="360" Top="72" Width="358.2" Height="22" Padding="4, 2, 4, 2" Text="₹ [NetTotal]" HorzAlign="Right" Font="Times New Roman, 11pt, style=Bold"/>
+
+      <TextObject Name="txtAuth" Left="0" Top="100" Width="718.2" Height="16" Text="Authorized Signatory" HorzAlign="Right" Font="Times New Roman, 9pt, style=Bold"/>
+    </ReportSummaryBand>
+  </ReportPage>
+</Report>

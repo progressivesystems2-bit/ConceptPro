@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Report ScriptLanguage="CSharp" ReportInfo.Created="2026-10-24" ReportInfo.Modified="2026-10-24" ReportInfo.CreatorVersion="2027.1.0.0">
+  <Dictionary>
+    <BusinessObjectDataSource Name="Items" ReferenceName="Items" DataType="null" Enabled="true">
+      <Column Name="Barcode" DataType="System.String"/>
+      <Column Name="ItemName" DataType="System.String"/>
+      <Column Name="Brand" DataType="System.String"/>
+      <Column Name="Size" DataType="System.String"/>
+      <Column Name="Mrp" DataType="System.Decimal"/>
+      <Column Name="Discount" DataType="System.Decimal"/>
+      <Column Name="NetAmt" DataType="System.Decimal"/>
+    </BusinessObjectDataSource>
+  </Dictionary>
+  <ReportPage Name="Page1" PaperWidth="50" PaperHeight="25" LeftMargin="1" TopMargin="1" RightMargin="1" BottomMargin="1">
+    <DataBand Name="Data1" Width="181.44" Height="86.93" DataSource="Items">
+      <TextObject Name="txtSaleHeader" Left="3.78" Top="2" Width="173.88" Height="14" Text="SPECIAL OFFER / SALE" Font="Segoe UI, 7.5pt, style=Bold" HorzAlign="Center"/>
+      <BarcodeObject Name="Barcode1" Left="11.34" Top="17" Width="158.76" Height="36" AutoSize="false" DataColumn="Items.Barcode" Expression="[Items.Barcode]" Text="12345678" Barcode="Code128"/>
+      <TextObject Name="txtItemDetails" Left="3.78" Top="54" Width="173.88" Height="12" Text="[Items.ItemName] | [Items.Size]" Font="Segoe UI, 6.5pt" HorzAlign="Center"/>
+      <TextObject Name="txtPrices" Left="3.78" Top="67" Width="173.88" Height="15" Text="MRP: ₹ [Items.Mrp]  Offer: ₹ [Items.NetAmt]" Font="Segoe UI, 7.5pt, style=Bold" HorzAlign="Center"/>
+    </DataBand>
+  </ReportPage>
+</Report>

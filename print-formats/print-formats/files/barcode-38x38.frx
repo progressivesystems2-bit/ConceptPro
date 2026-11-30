@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Report ScriptLanguage="CSharp" ReportInfo.Created="2026-10-24" ReportInfo.Modified="10/27/2026 16:01:55" ReportInfo.CreatorVersion="2027.1.0.0">
+  <Dictionary>
+    <BusinessObjectDataSource Name="Items" ReferenceName="Items" DataType="System.Int32" Enabled="true">
+      <Column Name="Barcode" DataType="System.String"/>
+      <Column Name="ItemName" DataType="System.String"/>
+      <Column Name="Brand" DataType="System.String"/>
+      <Column Name="Size" DataType="System.String"/>
+      <Column Name="Mrp" DataType="System.Decimal"/>
+    </BusinessObjectDataSource>
+  </Dictionary>
+  <ReportPage Name="Page1" PaperWidth="38" PaperHeight="38" LeftMargin="1" TopMargin="1" RightMargin="1" BottomMargin="1" Watermark.Font="Arial, 60pt">
+    <DataBand Name="Data1" Width="136.08" Height="136.9" DataSource="Items">
+      <TextObject Name="txtItemName" Left="2" Top="32.35" Width="132" Height="16" Text="[Items.ItemName]" HorzAlign="Center" Font="Segoe UI, 8pt, style=Bold"/>
+      <TextObject Name="txtDetails" Left="2" Top="50.35" Width="132" Height="14" Text="[Items.Brand] [Items.Size]" HorzAlign="Center" Font="Segoe UI, 7pt"/>
+      <BarcodeObject Name="Barcode1" Left="7.5" Top="66.35" Width="121" Height="50" AutoSize="false" DataColumn="Items.Barcode" Expression="[Items.Barcode]" Barcode="Code128" Barcode.AutoEncode="true"/>
+      <TextObject Name="txtMrp" Left="2" Top="118.9" Width="132" Height="18" Text="MRP: ₹ [Items.Mrp]" HorzAlign="Center" Font="Segoe UI, 8pt, style=Bold"/>
+    </DataBand>
+  </ReportPage>
+</Report>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Report ScriptLanguage="CSharp" ReportInfo.Created="2026-10-24" ReportInfo.Modified="2026-10-24" ReportInfo.CreatorVersion="2027.1.0.0">
+  <Dictionary>
+    <BusinessObjectDataSource Name="Items" ReferenceName="Items" DataType="null" Enabled="true">
+      <Column Name="Barcode" DataType="System.String"/>
+      <Column Name="ItemName" DataType="System.String"/>
+      <Column Name="Brand" DataType="System.String"/>
+      <Column Name="Size" DataType="System.String"/>
+      <Column Name="Mrp" DataType="System.Decimal"/>
+    </BusinessObjectDataSource>
+  </Dictionary>
+  <ReportPage Name="Page1" PaperWidth="38" PaperHeight="25" LeftMargin="1" TopMargin="1" RightMargin="1" BottomMargin="1">
+    <DataBand Name="Data1" Width="136.08" Height="86.93" DataSource="Items">
+      <TextObject Name="txtItemName" Left="2" Top="2" Width="132" Height="13" Text="[Items.ItemName]" Font="Segoe UI, 6.5pt, style=Bold" HorzAlign="Center"/>
+      <BarcodeObject Name="Barcode1" Left="7.5" Top="16" Width="121" Height="38" AutoSize="false" DataColumn="Items.Barcode" Expression="[Items.Barcode]" Text="12345678" Barcode="Code128"/>
+      <TextObject Name="txtDetails" Left="2" Top="55" Width="132" Height="12" Text="[Items.Brand] | [Items.Size]" Font="Segoe UI, 6pt" HorzAlign="Center"/>
+      <TextObject Name="txtMrp" Left="2" Top="68" Width="132" Height="14" Text="MRP: ₹ [Items.Mrp]" Font="Segoe UI, 7pt, style=Bold" HorzAlign="Center"/>
+    </DataBand>
+  </ReportPage>
+</Report>

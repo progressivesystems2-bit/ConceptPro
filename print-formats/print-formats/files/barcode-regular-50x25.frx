@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Report ScriptLanguage="CSharp" ReportInfo.Created="2026-10-24" ReportInfo.Modified="2026-10-24" ReportInfo.CreatorVersion="2027.1.0.0">
+  <Dictionary>
+    <BusinessObjectDataSource Name="Items" ReferenceName="Items" DataType="null" Enabled="true">
+      <Column Name="Barcode" DataType="System.String"/>
+      <Column Name="ItemName" DataType="System.String"/>
+      <Column Name="ItemCode" DataType="System.String"/>
+      <Column Name="Description" DataType="System.String"/>
+      <Column Name="Brand" DataType="System.String"/>
+      <Column Name="Colour" DataType="System.String"/>
+      <Column Name="ColourCode" DataType="System.String"/>
+      <Column Name="Size" DataType="System.String"/>
+      <Column Name="SizeCode" DataType="System.String"/>
+      <Column Name="SessionId" DataType="System.String"/>
+      <Column Name="SupplierName" DataType="System.String"/>
+      <Column Name="SupplierInvoiceNo" DataType="System.String"/>
+      <Column Name="CostPrice" DataType="System.Decimal"/>
+      <Column Name="Mrp" DataType="System.Decimal"/>
+      <Column Name="Discount" DataType="System.Decimal"/>
+      <Column Name="DiscountAmount" DataType="System.Decimal"/>
+      <Column Name="NetAmt" DataType="System.Decimal"/>
+      <Column Name="Qty" DataType="System.Decimal"/>
+      <Column Name="Hsn" DataType="System.String"/>
+      <Column Name="Status" DataType="System.String"/>
+      <Column Name="EntryDate" DataType="System.DateTime"/>
+    </BusinessObjectDataSource>
+  </Dictionary>
+  <ReportPage Name="Page1" PaperWidth="50" PaperHeight="25" LeftMargin="1" TopMargin="1" RightMargin="1" BottomMargin="1" FirstPageSource="15" OtherPagesSource="15">
+    <DataBand Name="Data1" Width="181.44" Height="86.93" DataSource="Items">
+      <TextObject Name="txtItemName" Left="3.78" Top="2" Width="173.88" Height="14" Text="[Items.ItemName]" Font="Segoe UI, 7.5pt, style=Bold" HorzAlign="Center"/>
+      <TextObject Name="txtBrandDetails" Left="3.78" Top="16" Width="173.88" Height="12" Text="[Items.Brand] [Items.Colour] [Items.Size]" Font="Segoe UI, 6.5pt" HorzAlign="Center"/>
+      <BarcodeObject Name="Barcode1" Left="11.34" Top="29" Width="158.76" Height="38" AutoSize="false" DataColumn="Items.Barcode" Expression="[Items.Barcode]" Text="12345678" Barcode="Code128" Barcode.AutoEncode="true"/>
+      <TextObject Name="txtMrp" Left="3.78" Top="68" Width="173.88" Height="14" Text="MRP: ₹ [Items.Mrp]" Font="Segoe UI, 7.5pt, style=Bold" HorzAlign="Center"/>
+    </DataBand>
+  </ReportPage>
+</Report>

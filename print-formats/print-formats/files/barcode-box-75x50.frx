@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Report ScriptLanguage="CSharp" ReportInfo.Created="2026-10-24" ReportInfo.Modified="2026-10-24" ReportInfo.CreatorVersion="2027.1.0.0">
+  <Dictionary>
+    <BusinessObjectDataSource Name="Items" ReferenceName="Items" DataType="null" Enabled="true">
+      <Column Name="Barcode" DataType="System.String"/>
+      <Column Name="ItemName" DataType="System.String"/>
+      <Column Name="ItemCode" DataType="System.String"/>
+      <Column Name="Brand" DataType="System.String"/>
+      <Column Name="Colour" DataType="System.String"/>
+      <Column Name="Size" DataType="System.String"/>
+      <Column Name="Mrp" DataType="System.Decimal"/>
+      <Column Name="Qty" DataType="System.Decimal"/>
+      <Column Name="Hsn" DataType="System.String"/>
+    </BusinessObjectDataSource>
+  </Dictionary>
+  <ReportPage Name="Page1" PaperWidth="75" PaperHeight="50" LeftMargin="2" TopMargin="2" RightMargin="2" BottomMargin="2">
+    <DataBand Name="Data1" Width="268.38" Height="173.88" DataSource="Items">
+      <TextObject Name="txtItemName" Left="3.78" Top="3.78" Width="260" Height="20" Text="[Items.ItemName]" Font="Segoe UI, 10pt, style=Bold" HorzAlign="Center"/>
+      <TextObject Name="txtDetails" Left="3.78" Top="26" Width="260" Height="16" Text="Brand: [Items.Brand]  |  Colour: [Items.Colour]  |  Size: [Items.Size]" Font="Segoe UI, 8pt" HorzAlign="Center"/>
+      <BarcodeObject Name="Barcode1" Left="20" Top="46" Width="228" Height="60" AutoSize="false" DataColumn="Items.Barcode" Expression="[Items.Barcode]" Text="12345678" Barcode="Code128"/>
+      <TextObject Name="txtQtyCode" Left="3.78" Top="110" Width="260" Height="18" Text="Code: [Items.ItemCode]  |  HSN: [Items.Hsn]  |  Qty: [Items.Qty]" Font="Segoe UI, 8.5pt" HorzAlign="Center"/>
+      <TextObject Name="txtMrp" Left="3.78" Top="132" Width="260" Height="24" Text="MRP: ₹ [Items.Mrp]" Font="Segoe UI, 11pt, style=Bold" HorzAlign="Center"/>
+    </DataBand>
+  </ReportPage>
+</Report>
