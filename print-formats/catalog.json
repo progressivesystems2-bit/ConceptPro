@@ -155,6 +155,50 @@
       "Version": "1.0",
       "DownloadUrl": "files/barcode-sale-50x25.frx",
       "PreviewImageUrl": "previews/barcode-sale-50x25.png"
+    },
+    {
+      "Id": "barcode-33x20-3up-classic",
+      "Name": "33x20 Triple Across \u2014 Classic",
+      "Category": "Barcode",
+      "PaperSize": "33x20mm (3-Up)",
+      "TargetFileName": "33x20_3up.frx",
+      "Description": "3-across 33x20mm thermal roll theme (105mm stock): clean classic layout with Item, Brand/Size, Code128 barcode, and MRP.",
+      "Version": "1.0",
+      "DownloadUrl": "files/barcode-33x20-3up-classic.frx",
+      "PreviewImageUrl": "previews/barcode-33x20-3up-classic.png"
+    },
+    {
+      "Id": "barcode-33x20-3up-dark",
+      "Name": "33x20 Triple Across \u2014 Dark Header",
+      "Category": "Barcode",
+      "PaperSize": "33x20mm (3-Up)",
+      "TargetFileName": "33x20_3up.frx",
+      "Description": "3-across 33x20mm thermal roll theme (105mm stock): bold black brand header bar, Item/Size, Code128 barcode, and MRP.",
+      "Version": "1.0",
+      "DownloadUrl": "files/barcode-33x20-3up-dark.frx",
+      "PreviewImageUrl": "previews/barcode-33x20-3up-dark.png"
+    },
+    {
+      "Id": "barcode-33x20-3up-sale",
+      "Name": "33x20 Triple Across \u2014 Sale Offer",
+      "Category": "Barcode",
+      "PaperSize": "33x20mm (3-Up)",
+      "TargetFileName": "33x20_3up.frx",
+      "Description": "3-across 33x20mm thermal roll theme (105mm stock): promotional layout showing MRP, discount %, and bold inverted Offer Price.",
+      "Version": "1.0",
+      "DownloadUrl": "files/barcode-33x20-3up-sale.frx",
+      "PreviewImageUrl": "previews/barcode-33x20-3up-sale.png"
+    },
+    {
+      "Id": "barcode-staff-id-50x25",
+      "Name": "Staff ID Barcode Label (50x25mm)",
+      "Category": "Barcode",
+      "PaperSize": "50x25mm",
+      "TargetFileName": "StaffBarcode.frx",
+      "Description": "Dedicated Staff Master barcode sticker printing Staff Name, Designation/Department, and scannable Code128 Staff Code.",
+      "Version": "1.0",
+      "DownloadUrl": "files/barcode-staff-id-50x25.frx",
+      "PreviewImageUrl": "previews/barcode-staff-id-50x25.png"
     }
   ]
 }
