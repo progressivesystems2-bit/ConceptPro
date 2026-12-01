@@ -103,7 +103,7 @@
         <TextObject Name="txtSectionHeader" Left="0" Top="2" Width="293" Height="15" Border.Lines="Bottom" Border.Width="0.5" Border.Color="Black" Padding="1, 1, 1, 1" Text="[Items.ItemGroup]" VertAlign="Center" Font="Arial, 8pt, style=Bold"/>
 
         <DataBand Name="Data1" Top="208" Width="293" Height="20" CanGrow="true" DataSource="Items">
-          <TextObject Name="colDesc" Left="0" Top="1" Width="108" Height="18" CanGrow="true" Padding="1, 1, 2, 2" Text="[Items.CatalogDescription]" Font="Arial, 7.5pt, style=Bold"/>
+          <TextObject Name="colDesc" Left="0" Top="1" Width="108" Height="18" CanGrow="true" Padding="1, 1, 2, 2" Text="[Items.CatalogDescription]" Font="Arial, 7.5pt"/>
           <TextObject Name="colQty" Left="108" Top="1" Width="26" Height="18" GrowToBottom="true" Padding="0, 1, 1, 1" Text="[Items.Qty]" HorzAlign="Right" VertAlign="Center" WordWrap="false" Font="Arial, 8pt"/>
           <TextObject Name="colRate" Left="134" Top="1" Width="37" Height="18" GrowToBottom="true" Padding="0, 1, 1, 1" Text="[Items.RateCompact]" HorzAlign="Right" VertAlign="Center" WordWrap="false" Font="Arial, 8pt"/>
           <TextObject Name="colGross" Left="171" Top="1" Width="42" Height="18" GrowToBottom="true" Padding="0, 1, 1, 1" Text="[Items.AmountCompact]" HorzAlign="Right" VertAlign="Center" WordWrap="false" Font="Arial, 8pt"/>
