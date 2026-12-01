@@ -87,6 +87,18 @@
       "IsBarcodeFormat": false
     },
     {
+      "Id": "80mm-Offer-Mop-Taxbreakdown-WithQR",
+      "Name": "80mm-Offer-Mop-Taxbreakdown-WithQR",
+      "Category": "Retail Invoice",
+      "PaperSize": "80mm",
+      "TargetFileName": "RetailInvoice.frx",
+      "Description": "80mm POS receipt with Fresh/Offer/Return grouping, Cash/Card MOP details, slab-wise CGST/SGST tax breakdown, and dynamic UPI payment QR code prefilled with the selected Card1/2/3 bank\u0027s UPI ID and entered amount.",
+      "Version": "1.0",
+      "DownloadUrl": "files/80mm-Offer-Mop-Taxbreakdown-WithQR.frx",
+      "PreviewImageUrl": "previews/80mm-Offer-Mop-Taxbreakdown-WithQR.png",
+      "IsBarcodeFormat": false
+    },
+    {
       "Id": "80mm-Offer-Mop-HSNTaxBreakdown",
       "Name": "80mm-Offer-Mop-HSNTaxBreakdown",
       "Category": "Retail Invoice",
