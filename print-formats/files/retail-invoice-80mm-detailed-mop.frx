@@ -65,114 +65,114 @@
     <Total Name="GroupGrossTotal" Expression="[Items.AmountValue]" Evaluator="Data1" PrintOn="GroupSaleReturnFooter" ResetAfterPrint="true"/>
     <Total Name="GroupNetTotal" Expression="[Items.NetTotalValue]" Evaluator="Data1" PrintOn="GroupSaleReturnFooter" ResetAfterPrint="true"/>
   </Dictionary>
-  <!-- 80mm receipt roll with 73mm (~274px) printable width; right header space (x=190..274) left empty for optional user logo -->
-  <ReportPage Name="Page1" PaperWidth="80" PaperHeight="297" LeftMargin="0" TopMargin="3" RightMargin="7" BottomMargin="3" UnlimitedHeight="true" FirstPageSource="15" OtherPagesSource="15">
-    <ReportTitleBand Name="ReportTitle1" Width="274" Height="64" CanGrow="true">
-      <TextObject Name="txtCompanyName" Left="0" Top="2" Width="188" Height="15" CanGrow="true" Text="[CompanyName]" Font="Arial, 9.5pt, style=Bold"/>
-      <TextObject Name="txtAddress" Left="0" Top="18" Width="188" Height="14" ShiftMode="Always" CanGrow="true" Text="[Address]" Font="Arial, 7.5pt"/>
-      <TextObject Name="txtPhone" Left="0" Top="33" Width="188" Height="13" ShiftMode="Always" CanGrow="true" Text="Mobile: [Phone]" Font="Arial, 7.5pt, style=Bold"/>
-      <TextObject Name="txtGstin" Left="0" Top="47" Width="188" Height="13" ShiftMode="Always" CanGrow="true" Text="GST No.: [GSTIN]" Font="Arial, 7.5pt, style=Bold"/>
+  <!-- 80mm receipt roll with 78mm (~293px) printable width (+5mm extra space on right); right header space (x=196..293) left empty for optional user logo -->
+  <ReportPage Name="Page1" PaperWidth="80" PaperHeight="297" LeftMargin="0" TopMargin="3" RightMargin="2" BottomMargin="3" UnlimitedHeight="true" FirstPageSource="15" OtherPagesSource="15">
+    <ReportTitleBand Name="ReportTitle1" Width="293" Height="64" CanGrow="true">
+      <TextObject Name="txtCompanyName" Left="0" Top="2" Width="195" Height="15" CanGrow="true" Text="[CompanyName]" Font="Arial, 9.5pt, style=Bold"/>
+      <TextObject Name="txtAddress" Left="0" Top="18" Width="195" Height="14" ShiftMode="Always" CanGrow="true" Text="[Address]" Font="Arial, 7.5pt"/>
+      <TextObject Name="txtPhone" Left="0" Top="33" Width="195" Height="13" ShiftMode="Always" CanGrow="true" Text="Mobile: [Phone]" Font="Arial, 7.5pt, style=Bold"/>
+      <TextObject Name="txtGstin" Left="0" Top="47" Width="195" Height="13" ShiftMode="Always" CanGrow="true" Text="GST No.: [GSTIN]" Font="Arial, 7.5pt, style=Bold"/>
 
-      <ChildBand Name="ChildHeaderMeta" Width="274" Height="106" CanGrow="true">
-        <LineObject Name="TitleTopLine1" Left="0" Top="2" Width="274" Height="0" Border.Width="0.75" Border.Color="Black"/>
-        <LineObject Name="TitleTopLine2" Left="0" Top="4.5" Width="274" Height="0" Border.Width="0.75" Border.Color="Black"/>
-        <TextObject Name="txtTitle" Left="0" Top="6" Width="274" Height="16" Text="RETAIL INVOICE" HorzAlign="Center" VertAlign="Center" Font="Times New Roman, 9.5pt, style=Bold"/>
-        <LineObject Name="TitleBotLine1" Left="0" Top="23" Width="274" Height="0" Border.Width="0.75" Border.Color="Black"/>
-        <LineObject Name="TitleBotLine2" Left="0" Top="25.5" Width="274" Height="0" Border.Width="0.75" Border.Color="Black"/>
+      <ChildBand Name="ChildHeaderMeta" Width="293" Height="106" CanGrow="true">
+        <LineObject Name="TitleTopLine1" Left="0" Top="2" Width="293" Height="0" Border.Width="0.75" Border.Color="Black"/>
+        <LineObject Name="TitleTopLine2" Left="0" Top="4.5" Width="293" Height="0" Border.Width="0.75" Border.Color="Black"/>
+        <TextObject Name="txtTitle" Left="0" Top="6" Width="293" Height="16" Text="RETAIL INVOICE" HorzAlign="Center" VertAlign="Center" Font="Times New Roman, 9.5pt, style=Bold"/>
+        <LineObject Name="TitleBotLine1" Left="0" Top="23" Width="293" Height="0" Border.Width="0.75" Border.Color="Black"/>
+        <LineObject Name="TitleBotLine2" Left="0" Top="25.5" Width="293" Height="0" Border.Width="0.75" Border.Color="Black"/>
 
-        <TextObject Name="txtBillNo" Left="0" Top="29" Width="138" Height="14" Padding="1, 1, 1, 1" Text="Bill No : [InvoiceNo]" VertAlign="Center" Font="Arial, 8pt"/>
-        <TextObject Name="txtBillDate" Left="138" Top="29" Width="136" Height="14" Padding="1, 1, 1, 1" Text="Bill Date : [InvoiceDate]" HorzAlign="Right" VertAlign="Center" Font="Arial, 8pt"/>
-        <LineObject Name="MetaDash1" Left="0" Top="45" Width="274" Height="0" Border.Style="Dash" Border.Width="0.75" Border.Color="Black"/>
+        <TextObject Name="txtBillNo" Left="0" Top="29" Width="148" Height="14" Padding="1, 1, 1, 1" Text="Bill No : [InvoiceNo]" VertAlign="Center" Font="Arial, 8pt"/>
+        <TextObject Name="txtBillDate" Left="148" Top="29" Width="145" Height="14" Padding="1, 1, 1, 1" Text="Bill Date : [InvoiceDate]" HorzAlign="Right" VertAlign="Center" Font="Arial, 8pt"/>
+        <LineObject Name="MetaDash1" Left="0" Top="45" Width="293" Height="0" Border.Style="Dash" Border.Width="0.75" Border.Color="Black"/>
 
-        <TextObject Name="txtCusName" Left="0" Top="48" Width="274" Height="14" CanGrow="true" Padding="1, 1, 1, 1" Text="Cus Name : [CustomerName]" VertAlign="Center" Font="Arial, 8pt"/>
-        <TextObject Name="txtCusMob" Left="0" Top="63" Width="274" Height="14" ShiftMode="Always" Padding="1, 1, 1, 1" Text="Cus Mob : [CustomerMobile]" VertAlign="Center" Font="Arial, 8pt"/>
-        <LineObject Name="MetaDash2" Left="0" Top="80" Width="274" Height="0" ShiftMode="Always" Border.Style="Dash" Border.Width="0.75" Border.Color="Black"/>
+        <TextObject Name="txtCusName" Left="0" Top="48" Width="293" Height="14" CanGrow="true" Padding="1, 1, 1, 1" Text="Cus Name : [CustomerName]" VertAlign="Center" Font="Arial, 8pt"/>
+        <TextObject Name="txtCusMob" Left="0" Top="63" Width="293" Height="14" ShiftMode="Always" Padding="1, 1, 1, 1" Text="Cus Mob : [CustomerMobile]" VertAlign="Center" Font="Arial, 8pt"/>
+        <LineObject Name="MetaDash2" Left="0" Top="80" Width="293" Height="0" ShiftMode="Always" Border.Style="Dash" Border.Width="0.75" Border.Color="Black"/>
 
-        <TextObject Name="hdrDesc" Left="0" Top="84" Width="102" Height="18" ShiftMode="Always" Text="" Font="Arial, 7.5pt"/>
-        <TextObject Name="hdrQty" Left="102" Top="84" Width="24" Height="18" ShiftMode="Always" Padding="0, 1, 1, 1" Text="QTY" HorzAlign="Right" VertAlign="Center" WordWrap="false" Font="Arial, 7pt"/>
-        <TextObject Name="hdrRate" Left="126" Top="84" Width="34" Height="18" ShiftMode="Always" Padding="0, 1, 1, 1" Text="RATE" HorzAlign="Right" VertAlign="Center" WordWrap="false" Font="Arial, 7pt"/>
-        <TextObject Name="hdrGross" Left="160" Top="84" Width="38" Height="18" ShiftMode="Always" Padding="0, 1, 1, 1" Text="G. AMT" HorzAlign="Right" VertAlign="Center" WordWrap="false" Font="Arial, 7pt"/>
-        <TextObject Name="hdrDis" Left="198" Top="84" Width="28" Height="18" ShiftMode="Always" Padding="0, 1, 1, 1" Text="DIS%" HorzAlign="Right" VertAlign="Center" WordWrap="false" Font="Arial, 7pt"/>
-        <TextObject Name="hdrAmt" Left="226" Top="84" Width="48" Height="18" ShiftMode="Always" Padding="0, 1, 1, 1" Text="AMOUNT" HorzAlign="Right" VertAlign="Center" WordWrap="false" Font="Arial, 7pt"/>
-        <LineObject Name="HdrBotLine" Left="0" Top="103" Width="274" Height="0" ShiftMode="Always" Border.Width="0.5" Border.Color="Black"/>
+        <TextObject Name="hdrDesc" Left="0" Top="84" Width="114" Height="18" ShiftMode="Always" Text="" Font="Arial, 7.5pt"/>
+        <TextObject Name="hdrQty" Left="114" Top="84" Width="26" Height="18" ShiftMode="Always" Padding="0, 1, 1, 1" Text="QTY" HorzAlign="Right" VertAlign="Center" WordWrap="false" Font="Arial, 7pt"/>
+        <TextObject Name="hdrRate" Left="140" Top="84" Width="36" Height="18" ShiftMode="Always" Padding="0, 1, 1, 1" Text="RATE" HorzAlign="Right" VertAlign="Center" WordWrap="false" Font="Arial, 7pt"/>
+        <TextObject Name="hdrGross" Left="176" Top="84" Width="40" Height="18" ShiftMode="Always" Padding="0, 1, 1, 1" Text="G. AMT" HorzAlign="Right" VertAlign="Center" WordWrap="false" Font="Arial, 7pt"/>
+        <TextObject Name="hdrDis" Left="216" Top="84" Width="28" Height="18" ShiftMode="Always" Padding="0, 1, 1, 1" Text="DIS%" HorzAlign="Right" VertAlign="Center" WordWrap="false" Font="Arial, 7pt"/>
+        <TextObject Name="hdrAmt" Left="244" Top="84" Width="49" Height="18" ShiftMode="Always" Padding="0, 1, 1, 1" Text="AMOUNT" HorzAlign="Right" VertAlign="Center" WordWrap="false" Font="Arial, 7pt"/>
+        <LineObject Name="HdrBotLine" Left="0" Top="103" Width="293" Height="0" ShiftMode="Always" Border.Width="0.5" Border.Color="Black"/>
       </ChildBand>
     </ReportTitleBand>
 
-    <GroupHeaderBand Name="GroupSaleReturn" Top="174" Width="274" Height="0" Condition="[Items.SaleOrReturnSortOrder]" SortOrder="Ascending">
-      <GroupHeaderBand Name="GroupItemSection" Top="178" Width="274" Height="18" Condition="[Items.ItemGroupSortOrder]" SortOrder="Ascending">
-        <TextObject Name="txtSectionHeader" Left="0" Top="3" Width="274" Height="14" Fill.Color="242, 242, 242" Padding="2, 1, 2, 1" Text="[Items.ItemGroup]" VertAlign="Center" Font="Arial, 7pt, style=Bold"/>
+    <GroupHeaderBand Name="GroupSaleReturn" Top="174" Width="293" Height="0" Condition="[Items.SaleOrReturnSortOrder]" SortOrder="Ascending">
+      <GroupHeaderBand Name="GroupItemSection" Top="178" Width="293" Height="18" Condition="[Items.ItemGroupSortOrder]" SortOrder="Ascending">
+        <TextObject Name="txtSectionHeader" Left="0" Top="3" Width="293" Height="14" Fill.Color="242, 242, 242" Padding="2, 1, 2, 1" Text="[Items.ItemGroup]" VertAlign="Center" Font="Arial, 7pt, style=Bold"/>
 
-        <DataBand Name="Data1" Top="200" Width="274" Height="20" CanGrow="true" DataSource="Items">
-          <TextObject Name="colDesc" Left="0" Top="1" Width="102" Height="18" CanGrow="true" Padding="1, 1, 2, 2" Text="[Items.CatalogDescription]" Font="Arial, 7pt"/>
-          <TextObject Name="colQty" Left="102" Top="1" Width="24" Height="18" GrowToBottom="true" Padding="0, 1, 1, 1" Text="[Items.Qty]" HorzAlign="Right" VertAlign="Center" WordWrap="false" Font="Arial, 7.5pt"/>
-          <TextObject Name="colRate" Left="126" Top="1" Width="34" Height="18" GrowToBottom="true" Padding="0, 1, 1, 1" Text="[Items.RateCompact]" HorzAlign="Right" VertAlign="Center" WordWrap="false" Font="Arial, 7.5pt"/>
-          <TextObject Name="colGross" Left="160" Top="1" Width="38" Height="18" GrowToBottom="true" Padding="0, 1, 1, 1" Text="[Items.AmountCompact]" HorzAlign="Right" VertAlign="Center" WordWrap="false" Font="Arial, 7.5pt"/>
-          <TextObject Name="colDis" Left="198" Top="1" Width="28" Height="18" GrowToBottom="true" Padding="0, 1, 1, 1" Text="[Items.DiscountPercent]" HorzAlign="Right" VertAlign="Center" WordWrap="false" Font="Arial, 7.5pt"/>
-          <TextObject Name="colAmt" Left="226" Top="1" Width="48" Height="18" GrowToBottom="true" Padding="0, 1, 1, 1" Text="[Items.NetTotalCompact]" HorzAlign="Right" VertAlign="Center" WordWrap="false" Font="Arial, 7.5pt"/>
+        <DataBand Name="Data1" Top="200" Width="293" Height="20" CanGrow="true" DataSource="Items">
+          <TextObject Name="colDesc" Left="0" Top="1" Width="114" Height="18" CanGrow="true" Padding="1, 1, 2, 2" Text="[Items.CatalogDescription]" Font="Arial, 7pt"/>
+          <TextObject Name="colQty" Left="114" Top="1" Width="26" Height="18" GrowToBottom="true" Padding="0, 1, 1, 1" Text="[Items.Qty]" HorzAlign="Right" VertAlign="Center" WordWrap="false" Font="Arial, 7.5pt"/>
+          <TextObject Name="colRate" Left="140" Top="1" Width="36" Height="18" GrowToBottom="true" Padding="0, 1, 1, 1" Text="[Items.RateCompact]" HorzAlign="Right" VertAlign="Center" WordWrap="false" Font="Arial, 7.5pt"/>
+          <TextObject Name="colGross" Left="176" Top="1" Width="40" Height="18" GrowToBottom="true" Padding="0, 1, 1, 1" Text="[Items.AmountCompact]" HorzAlign="Right" VertAlign="Center" WordWrap="false" Font="Arial, 7.5pt"/>
+          <TextObject Name="colDis" Left="216" Top="1" Width="28" Height="18" GrowToBottom="true" Padding="0, 1, 1, 1" Text="[Items.DiscountPercent]" HorzAlign="Right" VertAlign="Center" WordWrap="false" Font="Arial, 7.5pt"/>
+          <TextObject Name="colAmt" Left="244" Top="1" Width="49" Height="18" GrowToBottom="true" Padding="0, 1, 1, 1" Text="[Items.NetTotalCompact]" HorzAlign="Right" VertAlign="Center" WordWrap="false" Font="Arial, 7.5pt"/>
         </DataBand>
 
-        <GroupFooterBand Name="GroupItemSectionFooter" Top="224" Width="274" Height="0"/>
+        <GroupFooterBand Name="GroupItemSectionFooter" Top="224" Width="293" Height="0"/>
       </GroupHeaderBand>
 
-      <GroupFooterBand Name="GroupSaleReturnFooter" Top="228" Width="274" Height="22">
-        <LineObject Name="GrpFtrTop" Left="0" Top="1" Width="274" Height="0" Border.Width="0.75" Border.Color="Black"/>
-        <TextObject Name="ftrLabel" Left="0" Top="3" Width="102" Height="13" Padding="1, 1, 1, 1" Text="[Items.SaleOrReturnLabel]" VertAlign="Center" Font="Arial, 7.5pt, style=Bold"/>
-        <TextObject Name="ftrQty" Left="102" Top="3" Width="24" Height="13" Padding="0, 1, 1, 1" Text="[Format(&quot;{0:0.##}&quot;, [GroupQtyTotal])]" HorzAlign="Right" VertAlign="Center" WordWrap="false" Font="Arial, 7.5pt, style=Bold"/>
-        <TextObject Name="ftrRateBlank" Left="126" Top="3" Width="34" Height="13" Text="" Font="Arial, 7.5pt"/>
-        <TextObject Name="ftrGross" Left="160" Top="3" Width="38" Height="13" Padding="0, 1, 1, 1" Text="[Format(&quot;{0:#,##0.##}&quot;, [GroupGrossTotal])]" HorzAlign="Right" VertAlign="Center" WordWrap="false" Font="Arial, 7.5pt, style=Bold"/>
-        <TextObject Name="ftrAmt" Left="226" Top="3" Width="48" Height="13" Padding="0, 1, 1, 1" Text="[Format(&quot;{0:#,##0.##}&quot;, [GroupNetTotal])]" HorzAlign="Right" VertAlign="Center" WordWrap="false" Font="Arial, 7.5pt, style=Bold"/>
-        <LineObject Name="GrpFtrBot1" Left="0" Top="17" Width="274" Height="0" Border.Width="0.75" Border.Color="Black"/>
-        <LineObject Name="GrpFtrBot2" Left="0" Top="19.5" Width="274" Height="0" Border.Width="0.75" Border.Color="Black"/>
+      <GroupFooterBand Name="GroupSaleReturnFooter" Top="228" Width="293" Height="22">
+        <LineObject Name="GrpFtrTop" Left="0" Top="1" Width="293" Height="0" Border.Width="0.75" Border.Color="Black"/>
+        <TextObject Name="ftrLabel" Left="0" Top="3" Width="114" Height="13" Padding="1, 1, 1, 1" Text="[Items.SaleOrReturnLabel]" VertAlign="Center" Font="Arial, 7.5pt, style=Bold"/>
+        <TextObject Name="ftrQty" Left="114" Top="3" Width="26" Height="13" Padding="0, 1, 1, 1" Text="[Format(&quot;{0:0.##}&quot;, [GroupQtyTotal])]" HorzAlign="Right" VertAlign="Center" WordWrap="false" Font="Arial, 7.5pt, style=Bold"/>
+        <TextObject Name="ftrRateBlank" Left="140" Top="3" Width="36" Height="13" Text="" Font="Arial, 7.5pt"/>
+        <TextObject Name="ftrGross" Left="176" Top="3" Width="40" Height="13" Padding="0, 1, 1, 1" Text="[Format(&quot;{0:#,##0.##}&quot;, [GroupGrossTotal])]" HorzAlign="Right" VertAlign="Center" WordWrap="false" Font="Arial, 7.5pt, style=Bold"/>
+        <TextObject Name="ftrAmt" Left="244" Top="3" Width="49" Height="13" Padding="0, 1, 1, 1" Text="[Format(&quot;{0:#,##0.##}&quot;, [GroupNetTotal])]" HorzAlign="Right" VertAlign="Center" WordWrap="false" Font="Arial, 7.5pt, style=Bold"/>
+        <LineObject Name="GrpFtrBot1" Left="0" Top="17" Width="293" Height="0" Border.Width="0.75" Border.Color="Black"/>
+        <LineObject Name="GrpFtrBot2" Left="0" Top="19.5" Width="293" Height="0" Border.Width="0.75" Border.Color="Black"/>
       </GroupFooterBand>
     </GroupHeaderBand>
 
-    <ReportSummaryBand Name="ReportSummary1" Top="254" Width="274" Height="142" CanGrow="true">
-      <TextObject Name="txtTotQty" Left="0" Top="18" Width="110" Height="16" Text="Tot Qty :   [SaleQty]" VertAlign="Center" Font="Arial, 8.5pt, style=Bold"/>
+    <ReportSummaryBand Name="ReportSummary1" Top="254" Width="293" Height="142" CanGrow="true">
+      <TextObject Name="txtTotQty" Left="0" Top="18" Width="120" Height="16" Text="Tot Qty :   [SaleQty]" VertAlign="Center" Font="Arial, 8.5pt, style=Bold"/>
 
-      <TextObject Name="lblBillTotal" Left="114" Top="4" Width="98" Height="13" WordWrap="false" Text="BILL TOTAL :" VertAlign="Center" Font="Arial, 7.5pt"/>
-      <TextObject Name="valBillTotal" Left="212" Top="4" Width="62" Height="13" WordWrap="false" Text="[SaleTotal]" HorzAlign="Right" VertAlign="Center" Font="Arial, 7.5pt"/>
+      <TextObject Name="lblBillTotal" Left="133" Top="4" Width="98" Height="13" WordWrap="false" Text="BILL TOTAL :" VertAlign="Center" Font="Arial, 7.5pt"/>
+      <TextObject Name="valBillTotal" Left="231" Top="4" Width="62" Height="13" WordWrap="false" Text="[SaleTotal]" HorzAlign="Right" VertAlign="Center" Font="Arial, 7.5pt"/>
 
-      <TextObject Name="lblRetTotal" Left="114" Top="18" Width="98" Height="13" WordWrap="false" Text="[IIf([HasReturnItems] == &quot;true&quot;, &quot;RETURN TOTAL :&quot;, &quot;&quot;)]" VertAlign="Center" Font="Arial, 7.5pt"/>
-      <TextObject Name="valRetTotal" Left="212" Top="18" Width="62" Height="13" WordWrap="false" Text="[IIf([HasReturnItems] == &quot;true&quot;, [ReturnTotal], &quot;&quot;)]" HorzAlign="Right" VertAlign="Center" Font="Arial, 7.5pt"/>
+      <TextObject Name="lblRetTotal" Left="133" Top="18" Width="98" Height="13" WordWrap="false" Text="[IIf([HasReturnItems] == &quot;true&quot;, &quot;RETURN TOTAL :&quot;, &quot;&quot;)]" VertAlign="Center" Font="Arial, 7.5pt"/>
+      <TextObject Name="valRetTotal" Left="231" Top="18" Width="62" Height="13" WordWrap="false" Text="[IIf([HasReturnItems] == &quot;true&quot;, [ReturnTotal], &quot;&quot;)]" HorzAlign="Right" VertAlign="Center" Font="Arial, 7.5pt"/>
 
-      <LineObject Name="TotLine1" Left="114" Top="33" Width="160" Height="0" Border.Width="0.75" Border.Color="Black"/>
-      <TextObject Name="lblNetTotal" Left="114" Top="35" Width="98" Height="13" WordWrap="false" Text="NET TOTAL :" VertAlign="Center" Font="Arial, 7.5pt"/>
-      <TextObject Name="valNetTotal" Left="212" Top="35" Width="62" Height="13" WordWrap="false" Text="[SubNetTotal]" HorzAlign="Right" VertAlign="Center" Font="Arial, 7.5pt"/>
+      <LineObject Name="TotLine1" Left="133" Top="33" Width="160" Height="0" Border.Width="0.75" Border.Color="Black"/>
+      <TextObject Name="lblNetTotal" Left="133" Top="35" Width="98" Height="13" WordWrap="false" Text="NET TOTAL :" VertAlign="Center" Font="Arial, 7.5pt"/>
+      <TextObject Name="valNetTotal" Left="231" Top="35" Width="62" Height="13" WordWrap="false" Text="[SubNetTotal]" HorzAlign="Right" VertAlign="Center" Font="Arial, 7.5pt"/>
 
-      <LineObject Name="TotDouble1" Left="114" Top="50" Width="160" Height="0" Border.Width="0.75" Border.Color="Black"/>
-      <LineObject Name="TotDouble2" Left="114" Top="52.5" Width="160" Height="0" Border.Width="0.75" Border.Color="Black"/>
+      <LineObject Name="TotDouble1" Left="133" Top="50" Width="160" Height="0" Border.Width="0.75" Border.Color="Black"/>
+      <LineObject Name="TotDouble2" Left="133" Top="52.5" Width="160" Height="0" Border.Width="0.75" Border.Color="Black"/>
 
-      <TextObject Name="lblRound" Left="114" Top="55" Width="98" Height="13" WordWrap="false" Text="Round :" VertAlign="Center" Font="Arial, 7.5pt"/>
-      <TextObject Name="valRound" Left="212" Top="55" Width="62" Height="13" WordWrap="false" Text="[RoundedOffTrim]" HorzAlign="Right" VertAlign="Center" Font="Arial, 7.5pt"/>
+      <TextObject Name="lblRound" Left="133" Top="55" Width="98" Height="13" WordWrap="false" Text="Round :" VertAlign="Center" Font="Arial, 7.5pt"/>
+      <TextObject Name="valRound" Left="231" Top="55" Width="62" Height="13" WordWrap="false" Text="[RoundedOffTrim]" HorzAlign="Right" VertAlign="Center" Font="Arial, 7.5pt"/>
 
-      <TextObject Name="lblBillAmount" Left="114" Top="71" Width="102" Height="18" WordWrap="false" Text="BILL AMOUNT :" VertAlign="Center" Font="Arial, 8.5pt, style=Bold"/>
-      <TextObject Name="valBillAmount" Left="216" Top="71" Width="58" Height="18" WordWrap="false" Text="[NetTotalTrim]" HorzAlign="Right" VertAlign="Center" Font="Arial, 9.5pt, style=Bold"/>
+      <TextObject Name="lblBillAmount" Left="133" Top="71" Width="102" Height="18" WordWrap="false" Text="BILL AMOUNT :" VertAlign="Center" Font="Arial, 8.5pt, style=Bold"/>
+      <TextObject Name="valBillAmount" Left="235" Top="71" Width="58" Height="18" WordWrap="false" Text="[NetTotalTrim]" HorzAlign="Right" VertAlign="Center" Font="Arial, 9.5pt, style=Bold"/>
 
-      <TextObject Name="stars1" Left="0" Top="94" Width="274" Height="11" WordWrap="false" Clip="true" Text="****************************************************************************************************" Font="Arial, 7pt"/>
-      <TextObject Name="txtTotalDiscLine" Left="0" Top="106" Width="274" Height="14" Text="*Total Discount is : Rs.[TotalDiscountTrim]/-" VertAlign="Center" Font="Arial, 8pt, style=Bold"/>
-      <TextObject Name="stars2" Left="0" Top="121" Width="274" Height="11" WordWrap="false" Clip="true" Text="****************************************************************************************************" Font="Arial, 7pt"/>
+      <TextObject Name="stars1" Left="0" Top="94" Width="293" Height="11" WordWrap="false" Clip="true" Text="****************************************************************************************************" Font="Arial, 7pt"/>
+      <TextObject Name="txtTotalDiscLine" Left="0" Top="106" Width="293" Height="14" Text="*Total Discount is : Rs.[TotalDiscountTrim]/-" VertAlign="Center" Font="Arial, 8pt, style=Bold"/>
+      <TextObject Name="stars2" Left="0" Top="121" Width="293" Height="11" WordWrap="false" Clip="true" Text="****************************************************************************************************" Font="Arial, 7pt"/>
 
-      <ChildBand Name="ChildMopSection" Width="274" Height="28" CanGrow="true">
-        <TextObject Name="txtMopDetails" Left="0" Top="1" Width="274" Height="14" CanGrow="true" Text="MOP DETAILS :&gt;&gt;      [MopDetailsText]" VertAlign="Center" Font="Arial, 7.5pt, style=Bold"/>
-        <TextObject Name="stars3" Left="0" Top="17" Width="274" Height="11" ShiftMode="Always" WordWrap="false" Clip="true" Text="****************************************************************************************************" Font="Arial, 7pt"/>
+      <ChildBand Name="ChildMopSection" Width="293" Height="28" CanGrow="true">
+        <TextObject Name="txtMopDetails" Left="0" Top="1" Width="293" Height="14" CanGrow="true" Text="MOP DETAILS :&gt;&gt;      [MopDetailsText]" VertAlign="Center" Font="Arial, 7.5pt, style=Bold"/>
+        <TextObject Name="stars3" Left="0" Top="17" Width="293" Height="11" ShiftMode="Always" WordWrap="false" Clip="true" Text="****************************************************************************************************" Font="Arial, 7pt"/>
 
-        <ChildBand Name="ChildGstAndTerms" Width="274" Height="98" CanGrow="true">
-          <LineObject Name="TaxTopLine" Left="0" Top="4" Width="274" Height="0" Border.Width="0.75" Border.Color="Black"/>
-          <TextObject Name="hdrCgst" Left="150" Top="6" Width="58" Height="13" Text="CGST" HorzAlign="Right" VertAlign="Center" Font="Arial, 7.5pt, style=Bold"/>
-          <TextObject Name="hdrSgst" Left="212" Top="6" Width="62" Height="13" Text="SGST" HorzAlign="Right" VertAlign="Center" Font="Arial, 7.5pt, style=Bold"/>
-          <LineObject Name="TaxMidLine" Left="0" Top="20" Width="274" Height="0" Border.Width="0.75" Border.Color="Black"/>
-          <TextObject Name="txtBillIncludes" Left="36" Top="22" Width="114" Height="14" Text="This Bill Includes" VertAlign="Center" Font="Times New Roman, 8.5pt"/>
-          <TextObject Name="valCgst" Left="150" Top="22" Width="58" Height="14" Text="[CgstAmount]" HorzAlign="Right" VertAlign="Center" Font="Times New Roman, 8.5pt"/>
-          <TextObject Name="valSgst" Left="212" Top="22" Width="62" Height="14" Text="[SgstAmount]" HorzAlign="Right" VertAlign="Center" Font="Times New Roman, 8.5pt"/>
-          <TextObject Name="stars4" Left="0" Top="40" Width="274" Height="11" WordWrap="false" Clip="true" Text="****************************************************************************************************" Font="Arial, 7pt"/>
+        <ChildBand Name="ChildGstAndTerms" Width="293" Height="98" CanGrow="true">
+          <LineObject Name="TaxTopLine" Left="0" Top="4" Width="293" Height="0" Border.Width="0.75" Border.Color="Black"/>
+          <TextObject Name="hdrCgst" Left="169" Top="6" Width="58" Height="13" Text="CGST" HorzAlign="Right" VertAlign="Center" Font="Arial, 7.5pt, style=Bold"/>
+          <TextObject Name="hdrSgst" Left="231" Top="6" Width="62" Height="13" Text="SGST" HorzAlign="Right" VertAlign="Center" Font="Arial, 7.5pt, style=Bold"/>
+          <LineObject Name="TaxMidLine" Left="0" Top="20" Width="293" Height="0" Border.Width="0.75" Border.Color="Black"/>
+          <TextObject Name="txtBillIncludes" Left="55" Top="22" Width="114" Height="14" Text="This Bill Includes" VertAlign="Center" Font="Times New Roman, 8.5pt"/>
+          <TextObject Name="valCgst" Left="169" Top="22" Width="58" Height="14" Text="[CgstAmount]" HorzAlign="Right" VertAlign="Center" Font="Times New Roman, 8.5pt"/>
+          <TextObject Name="valSgst" Left="231" Top="22" Width="62" Height="14" Text="[SgstAmount]" HorzAlign="Right" VertAlign="Center" Font="Times New Roman, 8.5pt"/>
+          <TextObject Name="stars4" Left="0" Top="40" Width="293" Height="11" WordWrap="false" Clip="true" Text="****************************************************************************************************" Font="Arial, 7pt"/>
 
-          <TextObject Name="txtTcLabel" Left="0" Top="56" Width="274" Height="13" Text="T&amp;C :" Font="Arial, 7.5pt"/>
-          <TextObject Name="txtTcBody" Left="0" Top="71" Width="274" Height="24" CanGrow="true" Text="[Note]" Font="Arial, 7.5pt"/>
+          <TextObject Name="txtTcLabel" Left="0" Top="56" Width="293" Height="13" Text="T&amp;C :" Font="Arial, 7.5pt"/>
+          <TextObject Name="txtTcBody" Left="0" Top="71" Width="293" Height="24" CanGrow="true" Text="[Note]" Font="Arial, 7.5pt"/>
 
-          <ChildBand Name="ChildFooter" Width="274" Height="46">
-            <TextObject Name="stars5" Left="0" Top="2" Width="274" Height="11" WordWrap="false" Clip="true" Text="****************************************************************************************************" Font="Arial, 7pt"/>
-            <TextObject Name="txtThankYou" Left="0" Top="15" Width="274" Height="14" Text="|| THANK YOU FOR SHOPPING WITH US ||" HorzAlign="Center" VertAlign="Center" Font="Arial, 8pt, style=Bold"/>
-            <TextObject Name="txtVisitAgain" Left="0" Top="30" Width="274" Height="14" Text="|| PLEASE VISIT AGAIN ||" HorzAlign="Center" VertAlign="Center" Font="Arial, 8pt, style=Bold"/>
+          <ChildBand Name="ChildFooter" Width="293" Height="46">
+            <TextObject Name="stars5" Left="0" Top="2" Width="293" Height="11" WordWrap="false" Clip="true" Text="****************************************************************************************************" Font="Arial, 7pt"/>
+            <TextObject Name="txtThankYou" Left="0" Top="15" Width="293" Height="14" Text="|| THANK YOU FOR SHOPPING WITH US ||" HorzAlign="Center" VertAlign="Center" Font="Arial, 8pt, style=Bold"/>
+            <TextObject Name="txtVisitAgain" Left="0" Top="30" Width="293" Height="14" Text="|| PLEASE VISIT AGAIN ||" HorzAlign="Center" VertAlign="Center" Font="Arial, 8pt, style=Bold"/>
           </ChildBand>
         </ChildBand>
       </ChildBand>

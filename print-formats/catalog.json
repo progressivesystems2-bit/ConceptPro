@@ -51,12 +51,24 @@
       "IsBarcodeFormat": false
     },
     {
+      "Id": "retail-invoice-72mm-detailed-mop",
+      "Name": "Retail Invoice (72mm Sectioned \u002B MOP)",
+      "Category": "Retail Invoice",
+      "PaperSize": "72mm",
+      "TargetFileName": "RetailInvoice.frx",
+      "Description": "72mm printable-width POS receipt (with 7mm right safety margin) featuring left company header \u0026 empty right logo space, Fresh/Offer/Return grouping, Cash/Card MOP details, CGST/SGST totals, and Terms from DateRange.Note.",
+      "Version": "1.0",
+      "DownloadUrl": "files/retail-invoice-72mm-detailed-mop.frx",
+      "PreviewImageUrl": "previews/retail-invoice-72mm-detailed-mop.png",
+      "IsBarcodeFormat": false
+    },
+    {
       "Id": "retail-invoice-80mm-detailed-mop",
       "Name": "Retail Invoice (80mm Sectioned \u002B MOP)",
       "Category": "Retail Invoice",
       "PaperSize": "80mm",
       "TargetFileName": "RetailInvoice.frx",
-      "Description": "80mm POS receipt with left company header \u0026 empty right logo space, Fresh/Offer/Return grouping, Cash/Card MOP details, CGST/SGST totals, and Terms from DateRange.Note.",
+      "Description": "Full-width 80mm POS receipt (\u002B5mm wider on right) featuring left company header \u0026 empty right logo space, Fresh/Offer/Return grouping, Cash/Card MOP details, CGST/SGST totals, and Terms from DateRange.Note.",
       "Version": "1.0",
       "DownloadUrl": "files/retail-invoice-80mm-detailed-mop.frx",
       "PreviewImageUrl": "previews/retail-invoice-80mm-detailed-mop.png",
