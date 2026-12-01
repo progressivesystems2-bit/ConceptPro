@@ -31,7 +31,7 @@
       "Name": "Retail Invoice (80mm CGST/SGST Only)",
       "Category": "Retail Invoice",
       "PaperSize": "80mm",
-      "TargetFileName": "RetailInvoice_GstSummary.frx",
+      "TargetFileName": "RetailInvoice.frx",
       "Description": "Compact 80mm thermal POS receipt with slab-wise CGST/SGST tax summary (without HSN column).",
       "Version": "1.0",
       "DownloadUrl": "files/retail-invoice-80mm-gst.frx",
