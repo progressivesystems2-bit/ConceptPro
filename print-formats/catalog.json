@@ -63,15 +63,39 @@
       "IsBarcodeFormat": false
     },
     {
-      "Id": "retail-invoice-80mm-detailed-mop",
-      "Name": "Retail Invoice (80mm Sectioned \u002B MOP)",
+      "Id": "80mm-Offer-Mop",
+      "Name": "80mm-Offer-Mop",
       "Category": "Retail Invoice",
       "PaperSize": "80mm",
       "TargetFileName": "RetailInvoice.frx",
-      "Description": "Full-width 80mm POS receipt (\u002B5mm wider on right) featuring left company header \u0026 empty right logo space, Fresh/Offer/Return grouping, Cash/Card MOP details, CGST/SGST totals, and Terms from DateRange.Note.",
+      "Description": "Full-width 80mm POS receipt featuring Fresh/Offer/Return grouping, Cash/Card MOP details, CGST/SGST totals, and Terms from DateRange.Note.",
       "Version": "1.0",
-      "DownloadUrl": "files/retail-invoice-80mm-detailed-mop.frx",
-      "PreviewImageUrl": "previews/retail-invoice-80mm-detailed-mop.png",
+      "DownloadUrl": "files/80mm-Offer-Mop.frx",
+      "PreviewImageUrl": "previews/80mm-Offer-Mop.png",
+      "IsBarcodeFormat": false
+    },
+    {
+      "Id": "80mm-Offer-Mop-Taxbreakdown",
+      "Name": "80mm-Offer-Mop-Taxbreakdown",
+      "Category": "Retail Invoice",
+      "PaperSize": "80mm",
+      "TargetFileName": "RetailInvoice.frx",
+      "Description": "80mm POS receipt with Fresh/Offer/Return grouping, Cash/Card MOP details, and slab-wise CGST/SGST tax breakdown table.",
+      "Version": "1.0",
+      "DownloadUrl": "files/80mm-Offer-Mop-Taxbreakdown.frx",
+      "PreviewImageUrl": "previews/80mm-Offer-Mop-Taxbreakdown.png",
+      "IsBarcodeFormat": false
+    },
+    {
+      "Id": "80mm-Offer-Mop-HSNTaxBreakdown",
+      "Name": "80mm-Offer-Mop-HSNTaxBreakdown",
+      "Category": "Retail Invoice",
+      "PaperSize": "80mm",
+      "TargetFileName": "RetailInvoice.frx",
+      "Description": "80mm POS receipt with Fresh/Offer/Return grouping, Cash/Card MOP details, and HSN-wise CGST/SGST tax breakdown table.",
+      "Version": "1.0",
+      "DownloadUrl": "files/80mm-Offer-Mop-HSNTaxBreakdown.frx",
+      "PreviewImageUrl": "previews/80mm-Offer-Mop-HSNTaxBreakdown.png",
       "IsBarcodeFormat": false
     },
     {
