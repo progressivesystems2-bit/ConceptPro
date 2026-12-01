@@ -1,6 +1,6 @@
 {
   "SchemaVersion": 1,
-  "UpdatedAt": "2026-11-30",
+  "UpdatedAt": "2026-12-01",
   "Formats": [
     {
       "Id": "tax-invoice-a4-hsn",
@@ -48,6 +48,18 @@
       "Version": "1.0",
       "DownloadUrl": "files/retail-invoice-80mm-crisp.frx",
       "PreviewImageUrl": "previews/retail-invoice-80mm-crisp.png",
+      "IsBarcodeFormat": false
+    },
+    {
+      "Id": "retail-invoice-80mm-detailed-mop",
+      "Name": "Retail Invoice (80mm Sectioned \u002B MOP)",
+      "Category": "Retail Invoice",
+      "PaperSize": "80mm",
+      "TargetFileName": "RetailInvoice.frx",
+      "Description": "80mm POS receipt with left company header \u0026 empty right logo space, Fresh/Offer/Return grouping, Cash/Card MOP details, CGST/SGST totals, and Terms from DateRange.Note.",
+      "Version": "1.0",
+      "DownloadUrl": "files/retail-invoice-80mm-detailed-mop.frx",
+      "PreviewImageUrl": "previews/retail-invoice-80mm-detailed-mop.png",
       "IsBarcodeFormat": false
     },
     {
