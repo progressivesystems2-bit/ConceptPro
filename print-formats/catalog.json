@@ -1,6 +1,6 @@
 {
   "SchemaVersion": 1,
-  "UpdatedAt": "2026-12-01",
+  "UpdatedAt": "2026-12-02",
   "Formats": [
     {
       "Id": "tax-invoice-a4-hsn",
@@ -132,6 +132,18 @@
       "Version": "1.0",
       "DownloadUrl": "files/purchase-return-a4.frx",
       "PreviewImageUrl": "previews/purchase-return-a4.png",
+      "IsBarcodeFormat": false
+    },
+    {
+      "Id": "purchase-return-a4-tax-style",
+      "Name": "Purchase Return / Debit Note (A4 Tax Invoice Style)",
+      "Category": "Returns",
+      "PaperSize": "A4",
+      "TargetFileName": "PurchaseReturn.frx",
+      "Description": "A4 Tax Invoice-style Purchase Return / Debit Note with Supplier \u0026 Dispatch boxes, Original Bill No \u0026 Date, HSN tax summary subreport, and optional Note/Narration.",
+      "Version": "1.0",
+      "DownloadUrl": "files/purchase-return-a4-tax-style.frx",
+      "PreviewImageUrl": "previews/purchase-return-a4-tax-style.png",
       "IsBarcodeFormat": false
     },
     {
