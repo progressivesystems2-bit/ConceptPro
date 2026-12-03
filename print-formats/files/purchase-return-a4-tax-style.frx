@@ -172,8 +172,12 @@
         <TextObject Name="fillAmt" Left="618" Top="0" Width="100.2" Height="22" Border.Lines="Right" Border.Color="Black"/>
       </ChildBand>
 
-      <DataFooterBand Name="DataFooter1" Top="296" Width="718.2" Height="4">
-        <LineObject Name="ItemsBottomLine" Left="0" Top="0" Width="718.2" Height="0" Border.Width="1.2" Border.Color="Black"/>
+      <DataFooterBand Name="DataFooter1" Top="296" Width="718.2" Height="20">
+        <TextObject Name="ftrItemsSNo" Left="0" Top="0" Width="32" Height="20" Border.Lines="Left, Top, Bottom" Border.Width="1" Border.Color="Black" Fill.Color="245, 247, 250"/>
+        <TextObject Name="ftrItemsDesc" Left="32" Top="0" Width="276" Height="20" Border.Lines="Top, Right, Bottom" Border.Width="1" Border.Color="Black" Fill.Color="245, 247, 250" Padding="2, 2, 6, 2" Text="Total" HorzAlign="Right" VertAlign="Center" Font="Calibri, 8.5pt, style=Bold"/>
+        <TextObject Name="ftrItemsQty" Left="308" Top="0" Width="52" Height="20" Border.Lines="Top, Right, Bottom" Border.Width="1" Border.Color="Black" Fill.Color="245, 247, 250" Padding="2, 2, 4, 2" Text="[TotalQty]" HorzAlign="Right" VertAlign="Center" Font="Calibri, 8.5pt, style=Bold"/>
+        <TextObject Name="ftrItemsMid" Left="360" Top="0" Width="258" Height="20" Border.Lines="Top, Right, Bottom" Border.Width="1" Border.Color="Black" Fill.Color="245, 247, 250"/>
+        <TextObject Name="ftrItemsAmt" Left="618" Top="0" Width="100.2" Height="20" Border.Lines="Top, Right, Bottom" Border.Width="1" Border.Color="Black" Fill.Color="245, 247, 250" Padding="2, 2, 4, 2" Text="[GrossTotal]" HorzAlign="Right" VertAlign="Center" Font="Calibri, 8.5pt, style=Bold"/>
       </DataFooterBand>
     </DataBand>
 
