@@ -1,6 +1,6 @@
 {
   "SchemaVersion": 1,
-  "UpdatedAt": "2026-12-03",
+  "UpdatedAt": "2026-12-06",
   "Formats": [
     {
       "Id": "tax-invoice-a4-hsn",
@@ -12,7 +12,12 @@
       "Version": "2.0",
       "DownloadUrl": "files/tax-invoice-a4-hsn.frx",
       "PreviewImageUrl": "previews/tax-invoice-a4-hsn.png",
-      "IsBarcodeFormat": false
+      "IsPublic": true,
+      "AllowedClients": [],
+      "FileContent": null,
+      "PreviewImageBase64": null,
+      "IsBarcodeFormat": false,
+      "IsClientRestricted": false
     },
     {
       "Id": "retail-invoice-80mm-hsn",
@@ -24,7 +29,12 @@
       "Version": "1.0",
       "DownloadUrl": "files/retail-invoice-80mm-hsn.frx",
       "PreviewImageUrl": "previews/retail-invoice-80mm-hsn.png",
-      "IsBarcodeFormat": false
+      "IsPublic": true,
+      "AllowedClients": [],
+      "FileContent": null,
+      "PreviewImageBase64": null,
+      "IsBarcodeFormat": false,
+      "IsClientRestricted": false
     },
     {
       "Id": "retail-invoice-80mm-gst",
@@ -36,7 +46,12 @@
       "Version": "1.0",
       "DownloadUrl": "files/retail-invoice-80mm-gst.frx",
       "PreviewImageUrl": "previews/retail-invoice-80mm-gst.png",
-      "IsBarcodeFormat": false
+      "IsPublic": true,
+      "AllowedClients": [],
+      "FileContent": null,
+      "PreviewImageBase64": null,
+      "IsBarcodeFormat": false,
+      "IsClientRestricted": false
     },
     {
       "Id": "retail-invoice-80mm-crisp",
@@ -48,7 +63,12 @@
       "Version": "1.0",
       "DownloadUrl": "files/retail-invoice-80mm-crisp.frx",
       "PreviewImageUrl": "previews/retail-invoice-80mm-crisp.png",
-      "IsBarcodeFormat": false
+      "IsPublic": true,
+      "AllowedClients": [],
+      "FileContent": null,
+      "PreviewImageBase64": null,
+      "IsBarcodeFormat": false,
+      "IsClientRestricted": false
     },
     {
       "Id": "retail-invoice-72mm-detailed-mop",
@@ -60,7 +80,12 @@
       "Version": "1.0",
       "DownloadUrl": "files/retail-invoice-72mm-detailed-mop.frx",
       "PreviewImageUrl": "previews/retail-invoice-72mm-detailed-mop.png",
-      "IsBarcodeFormat": false
+      "IsPublic": true,
+      "AllowedClients": [],
+      "FileContent": null,
+      "PreviewImageBase64": null,
+      "IsBarcodeFormat": false,
+      "IsClientRestricted": false
     },
     {
       "Id": "80mm-Offer-Mop",
@@ -72,7 +97,12 @@
       "Version": "1.0",
       "DownloadUrl": "files/80mm-Offer-Mop.frx",
       "PreviewImageUrl": "previews/80mm-Offer-Mop.png",
-      "IsBarcodeFormat": false
+      "IsPublic": true,
+      "AllowedClients": [],
+      "FileContent": null,
+      "PreviewImageBase64": null,
+      "IsBarcodeFormat": false,
+      "IsClientRestricted": false
     },
     {
       "Id": "80mm-Offer-Mop-Taxbreakdown",
@@ -84,7 +114,12 @@
       "Version": "1.0",
       "DownloadUrl": "files/80mm-Offer-Mop-Taxbreakdown.frx",
       "PreviewImageUrl": "previews/80mm-Offer-Mop-Taxbreakdown.png",
-      "IsBarcodeFormat": false
+      "IsPublic": true,
+      "AllowedClients": [],
+      "FileContent": null,
+      "PreviewImageBase64": null,
+      "IsBarcodeFormat": false,
+      "IsClientRestricted": false
     },
     {
       "Id": "80mm-Offer-Mop-Taxbreakdown-WithQR",
@@ -96,7 +131,46 @@
       "Version": "1.0",
       "DownloadUrl": "files/80mm-Offer-Mop-Taxbreakdown-WithQR.frx",
       "PreviewImageUrl": "previews/80mm-Offer-Mop-Taxbreakdown-WithQR.png",
-      "IsBarcodeFormat": false
+      "IsPublic": true,
+      "AllowedClients": [],
+      "FileContent": null,
+      "PreviewImageBase64": null,
+      "IsBarcodeFormat": false,
+      "IsClientRestricted": false
+    },
+    {
+      "Id": "MOP-72mm-QR-DisAmt",
+      "Name": "MOP-72mm QR, DisAmt",
+      "Category": "Retail Invoice",
+      "PaperSize": "72mm",
+      "TargetFileName": "RetailInvoice.frx",
+      "Description": "72mm printable-width POS receipt (with 7mm right safety margin) featuring Fresh/Offer/Return grouping, Cash/Card/UPI MOP details, line-level Discount Amount (whole number), CGST/SGST totals, and dynamic UPI payment QR code.",
+      "Version": "1.0",
+      "DownloadUrl": "files/MOP-72mm-QR-DisAmt.frx",
+      "PreviewImageUrl": "previews/MOP-72mm-QR-DisAmt.png",
+      "IsPublic": true,
+      "AllowedClients": [],
+      "FileContent": null,
+      "PreviewImageBase64": null,
+      "IsBarcodeFormat": false,
+      "IsClientRestricted": false
+    },
+    {
+      "Id": "MOP-80mmQr-DisAmt",
+      "Name": "MOP-80mmQr, DisAmt",
+      "Category": "Retail Invoice",
+      "PaperSize": "80mm",
+      "TargetFileName": "RetailInvoice.frx",
+      "Description": "80mm POS receipt with Fresh/Offer/Return grouping, Cash/Card/UPI MOP details, line-level Discount Amount (whole number), slab-wise CGST/SGST tax breakdown, and dynamic UPI payment QR code.",
+      "Version": "1.0",
+      "DownloadUrl": "files/MOP-80mmQr-DisAmt.frx",
+      "PreviewImageUrl": "previews/MOP-80mmQr-DisAmt.png",
+      "IsPublic": true,
+      "AllowedClients": [],
+      "FileContent": null,
+      "PreviewImageBase64": null,
+      "IsBarcodeFormat": false,
+      "IsClientRestricted": false
     },
     {
       "Id": "80mm-Offer-Mop-HSNTaxBreakdown",
@@ -108,7 +182,12 @@
       "Version": "1.0",
       "DownloadUrl": "files/80mm-Offer-Mop-HSNTaxBreakdown.frx",
       "PreviewImageUrl": "previews/80mm-Offer-Mop-HSNTaxBreakdown.png",
-      "IsBarcodeFormat": false
+      "IsPublic": true,
+      "AllowedClients": [],
+      "FileContent": null,
+      "PreviewImageBase64": null,
+      "IsBarcodeFormat": false,
+      "IsClientRestricted": false
     },
     {
       "Id": "sales-return-80mm",
@@ -120,7 +199,12 @@
       "Version": "1.0",
       "DownloadUrl": "files/sales-return-80mm.frx",
       "PreviewImageUrl": "previews/sales-return-80mm.png",
-      "IsBarcodeFormat": false
+      "IsPublic": true,
+      "AllowedClients": [],
+      "FileContent": null,
+      "PreviewImageBase64": null,
+      "IsBarcodeFormat": false,
+      "IsClientRestricted": false
     },
     {
       "Id": "purchase-return-a4",
@@ -132,7 +216,12 @@
       "Version": "1.0",
       "DownloadUrl": "files/purchase-return-a4.frx",
       "PreviewImageUrl": "previews/purchase-return-a4.png",
-      "IsBarcodeFormat": false
+      "IsPublic": true,
+      "AllowedClients": [],
+      "FileContent": null,
+      "PreviewImageBase64": null,
+      "IsBarcodeFormat": false,
+      "IsClientRestricted": false
     },
     {
       "Id": "purchase-return-a4-tax-style",
@@ -144,7 +233,12 @@
       "Version": "1.0",
       "DownloadUrl": "files/purchase-return-a4-tax-style.frx",
       "PreviewImageUrl": "previews/purchase-return-a4-tax-style.png",
-      "IsBarcodeFormat": false
+      "IsPublic": true,
+      "AllowedClients": [],
+      "FileContent": null,
+      "PreviewImageBase64": null,
+      "IsBarcodeFormat": false,
+      "IsClientRestricted": false
     },
     {
       "Id": "credit-note-a4",
@@ -156,7 +250,12 @@
       "Version": "1.0",
       "DownloadUrl": "files/credit-note-a4.frx",
       "PreviewImageUrl": "previews/credit-note-a4.png",
-      "IsBarcodeFormat": false
+      "IsPublic": true,
+      "AllowedClients": [],
+      "FileContent": null,
+      "PreviewImageBase64": null,
+      "IsBarcodeFormat": false,
+      "IsClientRestricted": false
     },
     {
       "Id": "approval-challan-80mm",
@@ -168,7 +267,12 @@
       "Version": "1.0",
       "DownloadUrl": "files/approval-challan-80mm.frx",
       "PreviewImageUrl": "previews/approval-challan-80mm.png",
-      "IsBarcodeFormat": false
+      "IsPublic": true,
+      "AllowedClients": [],
+      "FileContent": null,
+      "PreviewImageBase64": null,
+      "IsBarcodeFormat": false,
+      "IsClientRestricted": false
     },
     {
       "Id": "barcode-regular-50x25",
@@ -180,7 +284,12 @@
       "Version": "1.0",
       "DownloadUrl": "files/barcode-regular-50x25.frx",
       "PreviewImageUrl": "previews/barcode-regular-50x25.png",
-      "IsBarcodeFormat": true
+      "IsPublic": true,
+      "AllowedClients": [],
+      "FileContent": null,
+      "PreviewImageBase64": null,
+      "IsBarcodeFormat": true,
+      "IsClientRestricted": false
     },
     {
       "Id": "barcode-38x38",
@@ -192,7 +301,12 @@
       "Version": "1.0",
       "DownloadUrl": "files/barcode-38x38.frx",
       "PreviewImageUrl": "previews/barcode-38x38.png",
-      "IsBarcodeFormat": true
+      "IsPublic": true,
+      "AllowedClients": [],
+      "FileContent": null,
+      "PreviewImageBase64": null,
+      "IsBarcodeFormat": true,
+      "IsClientRestricted": false
     },
     {
       "Id": "barcode-concept-38x38",
@@ -204,7 +318,12 @@
       "Version": "1.0",
       "DownloadUrl": "files/barcode-concept-38x38.frx",
       "PreviewImageUrl": "previews/barcode-concept-38x38.png",
-      "IsBarcodeFormat": true
+      "IsPublic": true,
+      "AllowedClients": [],
+      "FileContent": null,
+      "PreviewImageBase64": null,
+      "IsBarcodeFormat": true,
+      "IsClientRestricted": false
     },
     {
       "Id": "barcode-mini-38x25",
@@ -216,7 +335,12 @@
       "Version": "1.0",
       "DownloadUrl": "files/barcode-mini-38x25.frx",
       "PreviewImageUrl": "previews/barcode-mini-38x25.png",
-      "IsBarcodeFormat": true
+      "IsPublic": true,
+      "AllowedClients": [],
+      "FileContent": null,
+      "PreviewImageBase64": null,
+      "IsBarcodeFormat": true,
+      "IsClientRestricted": false
     },
     {
       "Id": "barcode-box-75x50",
@@ -228,7 +352,12 @@
       "Version": "1.0",
       "DownloadUrl": "files/barcode-box-75x50.frx",
       "PreviewImageUrl": "previews/barcode-box-75x50.png",
-      "IsBarcodeFormat": true
+      "IsPublic": true,
+      "AllowedClients": [],
+      "FileContent": null,
+      "PreviewImageBase64": null,
+      "IsBarcodeFormat": true,
+      "IsClientRestricted": false
     },
     {
       "Id": "barcode-sale-50x25",
@@ -240,7 +369,12 @@
       "Version": "1.0",
       "DownloadUrl": "files/barcode-sale-50x25.frx",
       "PreviewImageUrl": "previews/barcode-sale-50x25.png",
-      "IsBarcodeFormat": true
+      "IsPublic": true,
+      "AllowedClients": [],
+      "FileContent": null,
+      "PreviewImageBase64": null,
+      "IsBarcodeFormat": true,
+      "IsClientRestricted": false
     },
     {
       "Id": "barcode-33x20-3up-classic",
@@ -252,7 +386,12 @@
       "Version": "",
       "DownloadUrl": "files/barcode-33x20-3up-classic.frx",
       "PreviewImageUrl": "previews/barcode-33x20-3up-classic.png",
-      "IsBarcodeFormat": true
+      "IsPublic": true,
+      "AllowedClients": [],
+      "FileContent": null,
+      "PreviewImageBase64": null,
+      "IsBarcodeFormat": true,
+      "IsClientRestricted": false
     },
     {
       "Id": "barcode-33x20-3up-dark",
@@ -264,7 +403,12 @@
       "Version": "",
       "DownloadUrl": "files/barcode-33x20-3up-dark.frx",
       "PreviewImageUrl": "previews/barcode-33x20-3up-dark.png",
-      "IsBarcodeFormat": true
+      "IsPublic": true,
+      "AllowedClients": [],
+      "FileContent": null,
+      "PreviewImageBase64": null,
+      "IsBarcodeFormat": true,
+      "IsClientRestricted": false
     },
     {
       "Id": "barcode-33x20-3up-sale",
@@ -276,7 +420,12 @@
       "Version": "",
       "DownloadUrl": "files/barcode-33x20-3up-sale.frx",
       "PreviewImageUrl": "previews/barcode-33x20-3up-sale.png",
-      "IsBarcodeFormat": true
+      "IsPublic": true,
+      "AllowedClients": [],
+      "FileContent": null,
+      "PreviewImageBase64": null,
+      "IsBarcodeFormat": true,
+      "IsClientRestricted": false
     },
     {
       "Id": "barcode-staff-id-50x25",
@@ -288,7 +437,12 @@
       "Version": "1.0",
       "DownloadUrl": "files/barcode-staff-id-50x25.frx",
       "PreviewImageUrl": "previews/barcode-staff-id-50x25.png",
-      "IsBarcodeFormat": true
+      "IsPublic": true,
+      "AllowedClients": [],
+      "FileContent": null,
+      "PreviewImageBase64": null,
+      "IsBarcodeFormat": true,
+      "IsClientRestricted": false
     }
   ]
 }
