@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Report ScriptLanguage="CSharp" ReportInfo.Created="2026-12-29" ReportInfo.Modified="2026-12-29" ReportInfo.CreatorVersion="2027.1.0.0">
+  <Dictionary>
+    <BusinessObjectDataSource Name="Items" ReferenceName="Items" DataType="null" Enabled="true">
+      <Column Name="SNo" DataType="System.Int32"/>
+      <Column Name="ItemName" DataType="System.String"/>
+      <Column Name="Description" DataType="System.String"/>
+      <Column Name="Brand" DataType="System.String"/>
+      <Column Name="Size" DataType="System.String"/>
+      <Column Name="Barcode" DataType="System.String"/>
+      <Column Name="Hsn" DataType="System.String"/>
+      <Column Name="SalesMan" DataType="System.String"/>
+      <Column Name="ItemCode" DataType="System.String"/>
+      <Column Name="DesignNo" DataType="System.String"/>
+      <Column Name="LineType" DataType="System.String"/>
+      <Column Name="Qty" DataType="System.String"/>
+      <Column Name="Uqc" DataType="System.String"/>
+      <Column Name="Price" DataType="System.String"/>
+      <Column Name="Rate" DataType="System.String"/>
+      <Column Name="Amount" DataType="System.String"/>
+      <Column Name="DiscountPercent" DataType="System.String"/>
+      <Column Name="DiscountAmount" DataType="System.String"/>
+      <Column Name="DiscountText" DataType="System.String"/>
+      <Column Name="TaxPercent" DataType="System.String"/>
+      <Column Name="TaxRate" DataType="System.String"/>
+      <Column Name="TaxAmount" DataType="System.String"/>
+      <Column Name="FinalAmt" DataType="System.String"/>
+      <Column Name="NetTotal" DataType="System.String"/>
+      <Column Name="SecondaryInfo" DataType="System.String"/>
+      <Column Name="CatalogDescription" DataType="System.String"/>
+      <Column Name="RateCompact" DataType="System.String"/>
+      <Column Name="AmountCompact" DataType="System.String"/>
+      <Column Name="NetTotalCompact" DataType="System.String"/>
+    </BusinessObjectDataSource>
+    <BusinessObjectDataSource Name="GstSummary" ReferenceName="GstSummary" DataType="null" Enabled="true">
+      <Column Name="SNo" DataType="System.Int32"/>
+      <Column Name="TaxPercent" DataType="System.String"/>
+      <Column Name="TaxRate" DataType="System.String"/>
+      <Column Name="RateLabel" DataType="System.String"/>
+      <Column Name="Qty" DataType="System.String"/>
+      <Column Name="TaxableValue" DataType="System.String"/>
+      <Column Name="TaxableAmount" DataType="System.String"/>
+      <Column Name="TaxableWithRate" DataType="System.String"/>
+      <Column Name="CGSTRate" DataType="System.String"/>
+      <Column Name="CGSTRatePercent" DataType="System.String"/>
+      <Column Name="CGSTAmount" DataType="System.String"/>
+      <Column Name="CGSTDisplay" DataType="System.String"/>
+      <Column Name="SGSTRate" DataType="System.String"/>
+      <Column Name="SGSTRatePercent" DataType="System.String"/>
+      <Column Name="SGSTAmount" DataType="System.String"/>
+      <Column Name="SGSTDisplay" DataType="System.String"/>
+      <Column Name="IGSTRate" DataType="System.String"/>
+      <Column Name="IGSTRatePercent" DataType="System.String"/>
+      <Column Name="IGSTAmount" DataType="System.String"/>
+      <Column Name="IGSTDisplay" DataType="System.String"/>
+      <Column Name="TaxAmount" DataType="System.String"/>
+      <Column Name="TotalTax" DataType="System.String"/>
+      <Column Name="TotalGst" DataType="System.String"/>
+      <Column Name="TotalAmount" DataType="System.String"/>
+    </BusinessObjectDataSource>
+    <Parameter Name="CompanyName" DataType="System.String" Expression="&quot;CONCEPT GARMENTS&quot;"/>
+    <Parameter Name="Address" DataType="System.String" Expression="&quot;Main Road, Near Market Square, Odisha - 753001&quot;"/>
+    <Parameter Name="Phone" DataType="System.String" Expression="&quot;9876543210 / 9876543211&quot;"/>
+    <Parameter Name="GSTIN" DataType="System.String" Expression="&quot;21AABCC1234D1Z5&quot;"/>
+    <Parameter Name="Note" DataType="System.String" Expression="&quot;1. Price are Fix Rate &amp; Inclusive of all Taxes.&#13;&#10;2. Exchange within 7days in same condition with Bill &amp; Tag&#13;&#10;3. Exchange Time: 2PM to 4PM.&#13;&#10;4. No guarantee for colour quality on any item.&#13;&#10;5. No Cash refund in any condition.&#13;&#10;6. All Disputes are subject to local Jurisdiction.&quot;"/>
+    <Parameter Name="InvoiceNo" DataType="System.String" Expression="&quot;A/26 27/ 13167&quot;"/>
+    <Parameter Name="InvoiceDate" DataType="System.String" Expression="&quot;29/12/2026&quot;"/>
+    <Parameter Name="InvoiceDateTime" DataType="System.String" Expression="&quot;29-12-2026  19:21:35&quot;"/>
+    <Parameter Name="SalesMan" DataType="System.String" Expression="&quot;RAJ&quot;"/>
+    <Parameter Name="CustomerName" DataType="System.String" Expression="&quot;&quot;"/>
+    <Parameter Name="CustomerMobile" DataType="System.String" Expression="&quot;&quot;"/>
+    <Parameter Name="TotalQty" DataType="System.String" Expression="&quot;1.00&quot;"/>
+    <Parameter Name="GrossTotal" DataType="System.String" Expression="&quot;650.00&quot;"/>
+    <Parameter Name="Discount" DataType="System.String" Expression="&quot;0.00&quot;"/>
+    <Parameter Name="RoundedOffAmount" DataType="System.String" Expression="&quot;0.00&quot;"/>
+    <Parameter Name="NetTotal" DataType="System.String" Expression="&quot;650.00&quot;"/>
+    <Parameter Name="AmountInWords" DataType="System.String" Expression="&quot;Six Hundred and Fifty Only.&quot;"/>
+    <Parameter Name="TenderCashAmount" DataType="System.String" Expression="&quot;0.00&quot;"/>
+    <Parameter Name="TenderCardAmount" DataType="System.String" Expression="&quot;0.00&quot;"/>
+    <Parameter Name="TenderUpiAmount" DataType="System.String" Expression="&quot;650.00&quot;"/>
+    <Parameter Name="DueAmount" DataType="System.String" Expression="&quot;0.00&quot;"/>
+    <Parameter Name="TotalGstTaxable" DataType="System.String" Expression="&quot;619.04&quot;"/>
+    <Parameter Name="TotalGstCgst" DataType="System.String" Expression="&quot;15.48&quot;"/>
+    <Parameter Name="TotalGstSgst" DataType="System.String" Expression="&quot;15.48&quot;"/>
+    <Parameter Name="TotalGstIgst" DataType="System.String" Expression="&quot;0.00&quot;"/>
+    <Parameter Name="TotalGstTax" DataType="System.String" Expression="&quot;30.96&quot;"/>
+  </Dictionary>
+  <ReportPage Name="Page1" PaperWidth="80" PaperHeight="297" LeftMargin="4" TopMargin="3" RightMargin="4" BottomMargin="3" Watermark.Font="Arial, 60pt" UnlimitedHeight="true" FirstPageSource="15" OtherPagesSource="15">
+    <ReportTitleBand Name="ReportTitle1" Width="272.13" Height="174" CanGrow="true">
+      <TextObject Name="txtCompanyName" Left="0" Top="2" Width="272" Height="22" CanGrow="true" Text="[CompanyName]" HorzAlign="Center" VertAlign="Center" Font="Georgia, 12.2pt, style=Bold"/>
+      <TextObject Name="txtAddress" Left="4" Top="26" Width="264" Height="14" CanGrow="true" Text="[Address]" HorzAlign="Center" Font="Arial, 7.6pt"/>
+      <TextObject Name="txtGstin" Left="4" Top="42" Width="264" Height="13" CanGrow="true" ShiftMode="Always" Text="GSTIN : [GSTIN]" HorzAlign="Center" Font="Arial, 7.8pt, style=Bold"/>
+      <TextObject Name="txtPhone" Left="4" Top="56" Width="264" Height="13" CanGrow="true" ShiftMode="Always" Text="Helpline: [Phone]" HorzAlign="Center" Font="Arial, 7.5pt"/>
+
+      <TextObject Name="sepTitleTop" Left="0" Top="73" Width="272" Height="10" ShiftMode="Always" Text="++++++++++++++++++++++++++++++++++++++++++++++++" HorzAlign="Center" VertAlign="Center" WordWrap="false" Font="Courier New, 6.8pt, style=Bold"/>
+      <TextObject Name="txtTitle" Left="0" Top="83" Width="272" Height="18" ShiftMode="Always" Text="TAX INVOICE" HorzAlign="Center" VertAlign="Center" Font="Arial, 10.5pt, style=Bold"/>
+      <TextObject Name="sepTitleBot" Left="0" Top="101" Width="272" Height="10" ShiftMode="Always" Text="++++++++++++++++++++++++++++++++++++++++++++++++" HorzAlign="Center" VertAlign="Center" WordWrap="false" Font="Courier New, 6.8pt, style=Bold"/>
+
+      <TextObject Name="lblInvNo" Left="2" Top="114" Width="96" Height="13" ShiftMode="Always" Text="Invoice No" VertAlign="Center" Font="Arial, 8pt"/>
+      <TextObject Name="valInvNo" Left="98" Top="114" Width="172" Height="13" ShiftMode="Always" Text=": [InvoiceNo]" VertAlign="Center" Font="Arial, 8pt, style=Bold"/>
+
+      <TextObject Name="lblInvDate" Left="2" Top="128" Width="96" Height="13" ShiftMode="Always" Text="Invoice Date/Time" VertAlign="Center" Font="Arial, 8pt"/>
+      <TextObject Name="valInvDate" Left="98" Top="128" Width="172" Height="13" ShiftMode="Always" Text=": [InvoiceDateTime]" VertAlign="Center" Font="Arial, 8pt"/>
+
+      <TextObject Name="lblSalesman" Left="2" Top="142" Width="96" Height="13" ShiftMode="Always" Text="Salesman" VertAlign="Center" Font="Arial, 8pt"/>
+      <TextObject Name="valSalesman" Left="98" Top="142" Width="172" Height="13" ShiftMode="Always" Text=": [SalesMan]" VertAlign="Center" Font="Arial, 8pt"/>
+
+      <TextObject Name="lblCustomer" Left="2" Top="156" Width="96" Height="13" ShiftMode="Always" Text="Customer" VertAlign="Center" Font="Arial, 8pt"/>
+      <TextObject Name="valCustomer" Left="98" Top="156" Width="172" Height="13" ShiftMode="Always" CanGrow="true" Text=": [CustomerName]" VertAlign="Center" Font="Arial, 8pt"/>
+
+      <ChildBand Name="ChildHeaderMobile" Top="178" Width="272.13" Height="42" CanGrow="true">
+        <TextObject Name="lblMobile" Left="2" Top="0" Width="96" Height="14" Text="Mobile No" VertAlign="Center" Font="Arial, 8pt"/>
+        <TextObject Name="valMobile" Left="98" Top="0" Width="172" Height="14" Text=": [CustomerMobile]" VertAlign="Center" Font="Arial, 8pt"/>
+
+        <TextObject Name="hdrProduct" Left="0" Top="20" Width="162" Height="19" Border.Lines="Left, Top, Bottom" Border.Color="Black" Border.Width="0.75" Text="Product" HorzAlign="Center" VertAlign="Center" Font="Arial, 8.2pt, style=Bold"/>
+        <TextObject Name="hdrQty" Left="162" Top="20" Width="30" Height="19" Border.Lines="Left, Top, Bottom" Border.Color="Black" Border.Width="0.75" Text="Qty" HorzAlign="Center" VertAlign="Center" WordWrap="false" Font="Arial, 8.2pt, style=Bold"/>
+        <TextObject Name="hdrRate" Left="192" Top="20" Width="38" Height="19" Border.Lines="Left, Top, Bottom" Border.Color="Black" Border.Width="0.75" Text="Rate" HorzAlign="Center" VertAlign="Center" WordWrap="false" Font="Arial, 8.2pt, style=Bold"/>
+        <TextObject Name="hdrNet" Left="230" Top="20" Width="42" Height="19" Border.Lines="All" Border.Color="Black" Border.Width="0.75" Text="Net" HorzAlign="Center" VertAlign="Center" WordWrap="false" Font="Arial, 8.2pt, style=Bold"/>
+      </ChildBand>
+    </ReportTitleBand>
+
+    <DataBand Name="Data1" Top="224" Width="272.13" Height="31" CanGrow="true" DataSource="Items">
+      <TextObject Name="colProduct" Left="0" Top="2" Width="162" Height="14" CanGrow="true" Padding="2, 1, 2, 0" Text="[IIf([Items.DesignNo] == &quot;&quot;, [Items.ItemName], [Items.ItemName] + &quot;-&quot; + [Items.DesignNo])]" Font="Arial, 7.6pt, style=Bold"/>
+      <TextObject Name="colBarcodeSm" Left="0" Top="17" Width="162" Height="13" CanGrow="true" ShiftMode="Always" Padding="2, 0, 2, 1" Text="[IIf([Items.SalesMan] == &quot;&quot;, [Items.Barcode], IIf([Items.Barcode] == &quot;&quot;, [Items.SalesMan], [Items.Barcode] + &quot; | &quot; + [Items.SalesMan]))]" Font="Arial, 7.5pt"/>
+      <TextObject Name="colQty" Left="162" Top="2" Width="30" Height="28" GrowToBottom="true" Padding="1, 1, 1, 1" Text="[Items.Qty]" HorzAlign="Center" VertAlign="Top" WordWrap="false" Font="Arial, 8pt"/>
+      <TextObject Name="colRate" Left="192" Top="2" Width="38" Height="28" GrowToBottom="true" Padding="1, 1, 3, 1" Text="[Items.RateCompact]" HorzAlign="Right" VertAlign="Top" WordWrap="false" Font="Arial, 8pt"/>
+      <TextObject Name="colNet" Left="230" Top="2" Width="42" Height="28" GrowToBottom="true" Padding="1, 1, 3, 1" Text="[Items.NetTotalCompact]" HorzAlign="Right" VertAlign="Top" WordWrap="false" Font="Arial, 8pt, style=Bold"/>
+      <ChildBand Name="ChildItemSep" Top="259" Width="272.13" Height="4">
+        <LineObject Name="ItemSepLine" Left="0" Top="1" Width="272" Border.Color="Black" Border.Width="0.6"/>
+      </ChildBand>
+      <DataFooterBand Name="DataFooter1" Top="267" Width="272.13" Height="210" CanGrow="true">
+        <TextObject Name="lblSalesQty" Left="2" Top="5" Width="110" Height="14" Text="Sales Qty : [TotalQty]" VertAlign="Center" Font="Arial, 8.2pt, style=Bold"/>
+        <TextObject Name="lblGrossSale" Left="114" Top="5" Width="88" Height="14" Text="Gross Sale :" HorzAlign="Right" VertAlign="Center" Font="Arial, 8.2pt"/>
+        <TextObject Name="valGrossSale" Left="202" Top="5" Width="68" Height="14" Text="[GrossTotal]" HorzAlign="Right" VertAlign="Center" WordWrap="false" Font="Arial, 8.2pt"/>
+
+        <TextObject Name="lblRoundOff" Left="114" Top="20" Width="88" Height="14" Text="R.Off (+/-) :" HorzAlign="Right" VertAlign="Center" Font="Arial, 8.2pt"/>
+        <TextObject Name="valRoundOff" Left="202" Top="20" Width="68" Height="14" Text="[RoundedOffAmount]" HorzAlign="Right" VertAlign="Center" WordWrap="false" Font="Arial, 8.2pt"/>
+
+        <TextObject Name="lblBillValue" Left="16" Top="38" Width="136" Height="20" Text="BILL VALUE :" HorzAlign="Right" VertAlign="Center" Font="Arial, 11.5pt, style=Bold"/>
+        <TextObject Name="valBillValue" Left="154" Top="38" Width="116" Height="20" Text="₹ [NetTotal]" HorzAlign="Right" VertAlign="Center" WordWrap="false" Font="Segoe UI Symbol, 11.5pt, style=Bold"/>
+
+        <TextObject Name="txtInWords" Left="2" Top="61" Width="268" Height="14" CanGrow="true" Text="( In Words : [AmountInWords] )" VertAlign="Center" Font="Arial, 7.6pt, style=Bold"/>
+
+        <TextObject Name="hdrTenderTitle" Left="0" Top="83" Width="272" Height="14" ShiftMode="Always" Text="**************Tender Details**************" HorzAlign="Center" VertAlign="Center" WordWrap="false" Font="Courier New, 7.8pt, style=Bold"/>
+
+        <TextObject Name="lblCash" Left="0" Top="99" Width="170" Height="16" ShiftMode="Always" Border.Lines="Left, Top, Bottom" Border.Color="Black" Border.Width="0.6" Padding="4, 1, 2, 1" Text="Cash Amount" VertAlign="Center" Font="Arial, 8.2pt"/>
+        <TextObject Name="valCash" Left="170" Top="99" Width="102" Height="16" ShiftMode="Always" Border.Lines="All" Border.Color="Black" Border.Width="0.6" Padding="2, 1, 4, 1" Text="[TenderCashAmount]" HorzAlign="Right" VertAlign="Center" Font="Arial, 8.2pt"/>
+
+        <TextObject Name="lblCard" Left="0" Top="115" Width="170" Height="16" ShiftMode="Always" Border.Lines="Left, Bottom" Border.Color="Black" Border.Width="0.6" Padding="4, 1, 2, 1" Text="Card Amount" VertAlign="Center" Font="Arial, 8.2pt"/>
+        <TextObject Name="valCard" Left="170" Top="115" Width="102" Height="16" ShiftMode="Always" Border.Lines="Left, Right, Bottom" Border.Color="Black" Border.Width="0.6" Padding="2, 1, 4, 1" Text="[TenderCardAmount]" HorzAlign="Right" VertAlign="Center" Font="Arial, 8.2pt"/>
+
+        <TextObject Name="lblUpi" Left="0" Top="131" Width="170" Height="16" ShiftMode="Always" Border.Lines="Left, Bottom" Border.Color="Black" Border.Width="0.6" Padding="4, 1, 2, 1" Text="UPI Amount" VertAlign="Center" Font="Arial, 8.2pt"/>
+        <TextObject Name="valUpi" Left="170" Top="131" Width="102" Height="16" ShiftMode="Always" Border.Lines="Left, Right, Bottom" Border.Color="Black" Border.Width="0.6" Padding="2, 1, 4, 1" Text="[TenderUpiAmount]" HorzAlign="Right" VertAlign="Center" Font="Arial, 8.2pt"/>
+
+        <TextObject Name="lblCreditDue" Left="0" Top="147" Width="170" Height="16" ShiftMode="Always" Border.Lines="Left, Bottom" Border.Color="Black" Border.Width="0.6" Padding="4, 1, 2, 1" Text="Credit Due" VertAlign="Center" Font="Arial, 8.2pt"/>
+        <TextObject Name="valCreditDue" Left="170" Top="147" Width="102" Height="16" ShiftMode="Always" Border.Lines="Left, Right, Bottom" Border.Color="Black" Border.Width="0.6" Padding="2, 1, 4, 1" Text="[DueAmount]" HorzAlign="Right" VertAlign="Center" Font="Arial, 8.2pt"/>
+
+        <TextObject Name="txtGstTitle" Left="0" Top="171" Width="272" Height="14" ShiftMode="Always" Text="Gst Receipt Summary" HorzAlign="Center" VertAlign="Center" Font="Arial, 8.5pt, style=Bold"/>
+
+        <TextObject Name="hdrGstTaxable" Left="0" Top="188" Width="76" Height="15" ShiftMode="Always" Border.Lines="Top, Bottom" Border.Color="Black" Border.Width="0.6" Padding="2, 1, 3, 1" Text="TAXABLE" HorzAlign="Center" VertAlign="Center" Font="Arial, 7.6pt, style=Bold"/>
+        <TextObject Name="hdrGstCgst" Left="76" Top="188" Width="66" Height="15" ShiftMode="Always" Border.Lines="Top, Bottom" Border.Color="Black" Border.Width="0.6" Padding="2, 1, 3, 1" Text="CGST" HorzAlign="Center" VertAlign="Center" Font="Arial, 7.6pt, style=Bold"/>
+        <TextObject Name="hdrGstSgst" Left="142" Top="188" Width="66" Height="15" ShiftMode="Always" Border.Lines="Top, Bottom" Border.Color="Black" Border.Width="0.6" Padding="2, 1, 3, 1" Text="SGST" HorzAlign="Center" VertAlign="Center" Font="Arial, 7.6pt, style=Bold"/>
+        <TextObject Name="hdrGstIgst" Left="208" Top="188" Width="64" Height="15" ShiftMode="Always" Border.Lines="Top, Bottom" Border.Color="Black" Border.Width="0.6" Padding="2, 1, 3, 1" Text="IGST" HorzAlign="Center" VertAlign="Center" Font="Arial, 7.6pt, style=Bold"/>
+      </DataFooterBand>
+    </DataBand>
+
+    <DataBand Name="DataGstSummary" Top="481" Width="272.13" Height="15" CanGrow="true" DataSource="GstSummary">
+      <TextObject Name="colGstTaxable" Left="0" Top="0" Width="76" Height="15" Padding="2, 1, 2, 1" Text="[GstSummary.TaxableAmount]" HorzAlign="Center" VertAlign="Center" Font="Arial, 7.8pt"/>
+      <TextObject Name="colGstCgst" Left="76" Top="0" Width="66" Height="15" Padding="2, 1, 2, 1" Text="[GstSummary.CGSTAmount]" HorzAlign="Center" VertAlign="Center" Font="Arial, 7.8pt"/>
+      <TextObject Name="colGstSgst" Left="142" Top="0" Width="66" Height="15" Padding="2, 1, 2, 1" Text="[GstSummary.SGSTAmount]" HorzAlign="Center" VertAlign="Center" Font="Arial, 7.8pt"/>
+      <TextObject Name="colGstIgst" Left="208" Top="0" Width="64" Height="15" Padding="2, 1, 2, 1" Text="[GstSummary.IGSTAmount]" HorzAlign="Center" VertAlign="Center" Font="Arial, 7.8pt"/>
+    </DataBand>
+
+    <ReportSummaryBand Name="ReportSummary1" Top="500" Width="272.13" Height="64" CanGrow="true">
+      <LineObject Name="GstBotLine" Left="0" Top="1" Width="272" Border.Color="Black" Border.Width="0.6"/>
+      <TextObject Name="lblTermsTitle" Left="2" Top="6" Width="268" Height="14" Text="Terms &amp; Conditions :" VertAlign="Center" Font="Arial, 8.2pt, style=Bold"/>
+      <TextObject Name="txtTermsBody" Left="2" Top="21" Width="268" Height="18" CanGrow="true" Text="[Note]" Font="Arial, 7.3pt"/>
+      <ChildBand Name="ChildFooter" Top="568" Width="272.13" Height="24">
+        <TextObject Name="txtThankYou" Left="0" Top="4" Width="272" Height="16" Text="&lt;&lt;&lt;Thank You For Shopping With Us&gt;&gt;&gt;" HorzAlign="Center" VertAlign="Center" Font="Arial, 8.3pt, style=Bold"/>
+      </ChildBand>
+    </ReportSummaryBand>
+  </ReportPage>
+</Report>
